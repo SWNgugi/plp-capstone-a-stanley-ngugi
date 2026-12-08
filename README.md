@@ -23,7 +23,7 @@ The business grew in H1 2026, but nobody has checked what is driving the growth,
 | Output | Where |
 |---|---|
 | One-page visual report (static dashboard) | [`reports/visual_report.pdf`](reports/visual_report.pdf) |
-| Live Looker Studio dashboard | **ADD LINK HERE** (data file: [`reports/looker_data.csv`](reports/looker_data.csv)) |
+| Live Looker Studio dashboard | [Open the dashboard](https://datastudio.google.com/reporting/07dbbfbc-6a32-4d43-a19d-4f6272bcf73b) (data file: [`reports/looker_data.csv`](reports/looker_data.csv)) |
 | Executive summary (2 pages) | [`reports/executive_summary.pdf`](reports/executive_summary.pdf) and `.md` |
 | Slides (10 slides) | [`reports/slides.pdf`](reports/slides.pdf) |
 | Filterable Excel summary for stakeholders | [`reports/stakeholder_summary.xlsx`](reports/stakeholder_summary.xlsx) |
