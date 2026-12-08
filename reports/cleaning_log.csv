@@ -1,0 +1,32 @@
+step,table,dimension,issue,rows_affected,action,rationale
+1,customers,Uniqueness,duplicate customer_id,30,"dropped repeats, kept first",exact repeated records; keeping one is lossless
+2,customers,Consistency,county case and stray spaces,90,strip + title case,same five locations written differently would split every group-by
+3,customers,Timeliness,signup_date after extract date,0,none needed,check passed
+4,customers,Completeness,missing phone,40,kept as phone_valid = False,contact data is not used in the analysis; the flag keeps the audit trail
+5,customers,Validity,email without '@',20,kept as email_valid = False,"cannot be repaired reliably, and the email is removed in the next step anyway"
+6,customers,Privacy,"direct identifiers: full_name, phone, email",3000,columns removed from the clean table,data minimisation: no analysis question needs them
+7,products,Uniqueness,duplicate product_id,1,"dropped repeats, kept first",exact repeated record
+8,products,Consistency,category lower/upper case,2,title case,'phones' and 'Phones' would otherwise be two categories
+9,products,Accuracy,list price not above unit cost,0,none needed,check passed
+10,orders,Uniqueness,duplicate order_id,60,"dropped repeats, kept first",exact repeated records would double-count revenue
+11,orders,Consistency,branch case and stray spaces,360,strip + title case,same five branches written differently
+12,orders,Consistency,channel labels (online / In Store / phone order),480,"mapped to Online, In-store, Phone order",three standard channels are needed for the channel analysis
+13,orders,Consistency,dates written as DD/MM/YYYY instead of YYYY-MM-DD,239,parsed day-first into one datetime,assumes DD/MM/YYYY (Kenyan convention); month-first would give impossible months for many rows
+14,orders,Validity,unparseable order_date,0,dropped,an order with no date cannot be placed in time
+15,orders,Timeliness,order_date after extract date 2026-06-30,25,"dropped the orders (and their lines, step 24)","impossible dates; true date unknown, so they cannot be placed in a period"
+16,orders,Completeness,missing payment_method,240,filled with 'Unknown',payment method is not used for the main questions; dropping would lose valid revenue
+17,orders,Validity,status outside Completed/Returned/Cancelled,0,none needed,check passed
+18,orders,Completeness,customer_id missing (guest / no account),549,"kept, customer_type = 'Guest'","legitimate sales, mostly in-store walk-ins (a few carry an Online/Phone label, left as recorded); excluded from customer-level metrics (RFM, loyalty)"
+19,orders,Consistency,customer_id not found in customers,20,"kept, customer_id set to null, customer_type = 'Unmatched'","the sale happened, so revenue stays; the customer cannot be identified, so customer metrics skip it"
+20,orders,Accuracy,customers whose first order is before signup,0,none needed,check passed
+21,order_items,Uniqueness,duplicate line_id,80,"dropped repeats, kept first",exact repeats would double-count revenue
+22,order_items,Consistency,order_id not in orders (orphan lines),15,dropped,"no order header means no date, branch or channel, so the line cannot be analysed"
+23,order_items,Consistency,product_id not in products,0,dropped,"no category, cost or list price"
+24,order_items,Timeliness,lines belonging to future-dated orders,45,dropped,follows step 15
+25,order_items,Validity,quantity zero or negative,12,dropped,"returns are tracked in orders.status, so a negative quantity is an entry error; true quantity unknown"
+26,order_items,Validity,discount_pct above 100,6,recomputed from unit_price vs list price,"the recorded price is consistent with list price, so the discount can be recovered"
+27,order_items,Accuracy,unit_price about 10x list price (extra zero),20,reset to list price minus the recorded discount,the pattern is a clear keying slip; the correct price is recoverable
+28,order_items,Accuracy,unit_price below unit cost,81,kept (not an error),"laptops carry about 12% margin, so a 15-20% discount sells below cost: a business finding to analyse, not a data fault"
+29,order_items,Derived,line_revenue and line_cost added,19470,created columns,revenue = quantity x unit_price; cost = quantity x unit_cost; gross margin = revenue - cost
+30,orders,Consistency,orders left with no valid lines (only bad-quantity lines),5,dropped,"an order with no valid lines has no value, items or margin"
+31,"customers, orders",Privacy,customer_id is the key that links back to names,3000,replaced by salted SHA-256 pseudonym (K + 10 hex),reduces re-identification risk; joins still work
