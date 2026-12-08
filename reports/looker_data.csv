@@ -1,0 +1,1550 @@
+month,branch,channel,category,revenue,cost,units,order_lines,gross_margin
+2025-01-01,Eldoret,In-store,Accessories,45030,20820,27,17,24210
+2025-01-01,Eldoret,In-store,Audio,38055,24950,4,4,13105
+2025-01-01,Eldoret,In-store,Laptops,303000,266640,3,3,36360
+2025-01-01,Eldoret,In-store,Phones,471600,401280,13,12,70320
+2025-01-01,Eldoret,In-store,Smart Home,57670,41160,6,4,16510
+2025-01-01,Eldoret,In-store,Tablets,225200,184670,5,5,40530
+2025-01-01,Eldoret,Online,Accessories,29495,13600,13,12,15895
+2025-01-01,Eldoret,Online,Audio,28530,18910,5,5,9620
+2025-01-01,Eldoret,Online,Phones,180960,151680,7,6,29280
+2025-01-01,Eldoret,Online,Smart Home,88400,62580,6,5,25820
+2025-01-01,Eldoret,Online,Tablets,94700,78390,3,3,16310
+2025-01-01,Eldoret,Phone order,Accessories,7860,3630,5,4,4230
+2025-01-01,Eldoret,Phone order,Audio,6900,4480,1,1,2420
+2025-01-01,Eldoret,Phone order,Laptops,62700,58080,1,1,4620
+2025-01-01,Eldoret,Phone order,Phones,81600,65280,2,1,16320
+2025-01-01,Eldoret,Phone order,Smart Home,38000,28000,2,1,10000
+2025-01-01,Eldoret,Phone order,Tablets,18000,14760,1,1,3240
+2025-01-01,Kisumu,In-store,Accessories,43690,20080,28,20,23610
+2025-01-01,Kisumu,In-store,Audio,107070,70970,17,16,36100
+2025-01-01,Kisumu,In-store,Laptops,320700,285120,3,3,35580
+2025-01-01,Kisumu,In-store,Phones,516720,430080,16,13,86640
+2025-01-01,Kisumu,In-store,Smart Home,120300,84420,13,12,35880
+2025-01-01,Kisumu,In-store,Tablets,51300,44280,3,3,7020
+2025-01-01,Kisumu,Online,Accessories,49505,22620,24,14,26885
+2025-01-01,Kisumu,Online,Audio,41100,27890,7,6,13210
+2025-01-01,Kisumu,Online,Laptops,59400,58080,1,1,1320
+2025-01-01,Kisumu,Online,Phones,62400,49920,2,2,12480
+2025-01-01,Kisumu,Online,Smart Home,77480,55160,7,6,22320
+2025-01-01,Kisumu,Online,Tablets,83260,69870,3,3,13390
+2025-01-01,Kisumu,Phone order,Accessories,4300,1930,3,3,2370
+2025-01-01,Kisumu,Phone order,Audio,68595,46420,8,7,22175
+2025-01-01,Kisumu,Phone order,Laptops,211650,190080,2,2,21570
+2025-01-01,Kisumu,Phone order,Phones,132600,113280,3,3,19320
+2025-01-01,Kisumu,Phone order,Smart Home,24040,18200,3,2,5840
+2025-01-01,Kisumu,Phone order,Tablets,88220,78390,3,3,9830
+2025-01-01,Mombasa,In-store,Accessories,82375,38490,40,29,43885
+2025-01-01,Mombasa,In-store,Audio,81015,55590,12,11,25425
+2025-01-01,Mombasa,In-store,Laptops,666300,607200,6,6,59100
+2025-01-01,Mombasa,In-store,Phones,459480,382080,15,15,77400
+2025-01-01,Mombasa,In-store,Smart Home,93840,67480,14,12,26360
+2025-01-01,Mombasa,In-store,Tablets,158160,133500,5,5,24660
+2025-01-01,Mombasa,Online,Accessories,13150,5990,10,7,7160
+2025-01-01,Mombasa,Online,Audio,41955,28460,4,4,13495
+2025-01-01,Mombasa,Online,Laptops,142500,132000,1,1,10500
+2025-01-01,Mombasa,Online,Phones,155880,126720,6,6,29160
+2025-01-01,Mombasa,Online,Smart Home,39600,27720,3,2,11880
+2025-01-01,Mombasa,Phone order,Accessories,9000,4040,4,3,4960
+2025-01-01,Mombasa,Phone order,Audio,4200,2730,1,1,1470
+2025-01-01,Mombasa,Phone order,Laptops,42750,39600,1,1,3150
+2025-01-01,Mombasa,Phone order,Phones,103440,84480,4,4,18960
+2025-01-01,Mombasa,Phone order,Smart Home,18300,13720,2,2,4580
+2025-01-01,Mombasa,Phone order,Tablets,46740,40340,1,1,6400
+2025-01-01,Nairobi,In-store,Accessories,184495,84560,97,60,99935
+2025-01-01,Nairobi,In-store,Audio,278040,184670,40,37,93370
+2025-01-01,Nairobi,In-store,Laptops,1385850,1256640,14,14,129210
+2025-01-01,Nairobi,In-store,Phones,889080,741120,30,29,147960
+2025-01-01,Nairobi,In-store,Smart Home,324270,231140,33,25,93130
+2025-01-01,Nairobi,In-store,Tablets,445120,373270,12,12,71850
+2025-01-01,Nairobi,Online,Accessories,67095,31280,36,26,35815
+2025-01-01,Nairobi,Online,Audio,107565,71580,14,13,35985
+2025-01-01,Nairobi,Online,Laptops,345000,303600,3,3,41400
+2025-01-01,Nairobi,Online,Phones,398760,334080,10,8,64680
+2025-01-01,Nairobi,Online,Smart Home,79760,56980,9,8,22780
+2025-01-01,Nairobi,Online,Tablets,156600,133500,5,5,23100
+2025-01-01,Nairobi,Phone order,Accessories,15300,6860,11,7,8440
+2025-01-01,Nairobi,Phone order,Audio,35610,25170,6,5,10440
+2025-01-01,Nairobi,Phone order,Laptops,40500,39600,1,1,900
+2025-01-01,Nairobi,Phone order,Phones,227640,197760,7,6,29880
+2025-01-01,Nairobi,Phone order,Smart Home,32370,23240,2,2,9130
+2025-01-01,Nairobi,Phone order,Tablets,45500,38050,2,2,7450
+2025-01-01,Nakuru,In-store,Accessories,54750,25380,22,16,29370
+2025-01-01,Nakuru,In-store,Audio,108330,72160,11,10,36170
+2025-01-01,Nakuru,In-store,Laptops,567750,501600,8,8,66150
+2025-01-01,Nakuru,In-store,Phones,226680,186240,9,7,40440
+2025-01-01,Nakuru,In-store,Smart Home,105890,74900,13,11,30990
+2025-01-01,Nakuru,In-store,Tablets,150280,127260,4,4,23020
+2025-01-01,Nakuru,Online,Accessories,7090,3310,5,4,3780
+2025-01-01,Nakuru,Online,Audio,29100,19120,7,6,9980
+2025-01-01,Nakuru,Online,Laptops,357000,324720,4,4,32280
+2025-01-01,Nakuru,Online,Phones,85200,69120,4,3,16080
+2025-01-01,Nakuru,Online,Smart Home,6400,4480,1,1,1920
+2025-01-01,Nakuru,Online,Tablets,88220,78390,3,3,9830
+2025-01-01,Nakuru,Phone order,Accessories,3100,1390,2,2,1710
+2025-01-01,Nakuru,Phone order,Tablets,77600,63630,2,2,13970
+2025-02-01,Eldoret,In-store,Accessories,55900,25830,34,24,30070
+2025-02-01,Eldoret,In-store,Audio,90915,60840,12,12,30075
+2025-02-01,Eldoret,In-store,Laptops,237750,211200,3,3,26550
+2025-02-01,Eldoret,In-store,Phones,241080,205440,7,7,35640
+2025-02-01,Eldoret,In-store,Smart Home,72880,51940,10,8,20940
+2025-02-01,Eldoret,In-store,Tablets,246000,201720,5,5,44280
+2025-02-01,Eldoret,Online,Accessories,26110,12010,13,8,14100
+2025-02-01,Eldoret,Online,Audio,38070,25160,6,5,12910
+2025-02-01,Eldoret,Online,Laptops,452700,401280,5,5,51420
+2025-02-01,Eldoret,Online,Phones,222480,182400,7,5,40080
+2025-02-01,Eldoret,Online,Smart Home,56290,40880,7,7,15410
+2025-02-01,Eldoret,Online,Tablets,38800,31820,1,1,6980
+2025-02-01,Eldoret,Phone order,Accessories,5250,2370,5,5,2880
+2025-02-01,Eldoret,Phone order,Audio,31845,21650,6,5,10195
+2025-02-01,Eldoret,Phone order,Phones,67200,53760,4,2,13440
+2025-02-01,Eldoret,Phone order,Smart Home,29400,20580,3,3,8820
+2025-02-01,Kisumu,In-store,Accessories,84280,38450,41,27,45830
+2025-02-01,Kisumu,In-store,Audio,133980,91080,25,20,42900
+2025-02-01,Kisumu,In-store,Laptops,363600,345840,5,5,17760
+2025-02-01,Kisumu,In-store,Phones,601320,493440,25,22,107880
+2025-02-01,Kisumu,In-store,Smart Home,82480,60900,12,9,21580
+2025-02-01,Kisumu,In-store,Tablets,62600,52810,3,3,9790
+2025-02-01,Kisumu,Online,Accessories,17495,8300,9,6,9195
+2025-02-01,Kisumu,Online,Audio,25980,18150,6,4,7830
+2025-02-01,Kisumu,Online,Laptops,232650,208560,2,2,24090
+2025-02-01,Kisumu,Online,Phones,537360,441600,18,13,95760
+2025-02-01,Kisumu,Online,Smart Home,45600,31920,5,4,13680
+2025-02-01,Kisumu,Online,Tablets,18000,14760,1,1,3240
+2025-02-01,Kisumu,Phone order,Accessories,6370,2910,6,4,3460
+2025-02-01,Kisumu,Phone order,Audio,7140,5460,2,1,1680
+2025-02-01,Kisumu,Phone order,Phones,124800,99840,4,4,24960
+2025-02-01,Kisumu,Phone order,Smart Home,18770,13720,2,2,5050
+2025-02-01,Kisumu,Phone order,Tablets,83260,69870,3,3,13390
+2025-02-01,Mombasa,In-store,Accessories,102145,47450,62,42,54695
+2025-02-01,Mombasa,In-store,Audio,96990,63800,15,15,33190
+2025-02-01,Mombasa,In-store,Laptops,654000,575520,8,8,78480
+2025-02-01,Mombasa,In-store,Phones,452160,382080,15,14,70080
+2025-02-01,Mombasa,In-store,Smart Home,174670,125580,19,12,49090
+2025-02-01,Mombasa,In-store,Tablets,306180,252240,9,9,53940
+2025-02-01,Mombasa,Online,Accessories,42155,19130,21,13,23025
+2025-02-01,Mombasa,Online,Audio,89460,59680,9,9,29780
+2025-02-01,Mombasa,Online,Laptops,234600,211200,3,3,23400
+2025-02-01,Mombasa,Online,Phones,216720,178560,9,7,38160
+2025-02-01,Mombasa,Online,Smart Home,64770,45920,6,5,18850
+2025-02-01,Mombasa,Online,Tablets,77600,63630,2,2,13970
+2025-02-01,Mombasa,Phone order,Accessories,3005,1390,2,2,1615
+2025-02-01,Mombasa,Phone order,Audio,7140,5460,2,1,1680
+2025-02-01,Mombasa,Phone order,Laptops,108000,95040,1,1,12960
+2025-02-01,Nairobi,In-store,Accessories,159515,72970,90,61,86545
+2025-02-01,Nairobi,In-store,Audio,240285,159730,36,31,80555
+2025-02-01,Nairobi,In-store,Laptops,1059000,960960,14,14,98040
+2025-02-01,Nairobi,In-store,Phones,943200,768000,32,31,175200
+2025-02-01,Nairobi,In-store,Smart Home,273230,195020,26,20,78210
+2025-02-01,Nairobi,In-store,Tablets,455560,379510,13,13,76050
+2025-02-01,Nairobi,Online,Accessories,83480,38310,39,23,45170
+2025-02-01,Nairobi,Online,Audio,75150,50490,14,12,24660
+2025-02-01,Nairobi,Online,Laptops,387450,345840,5,5,41610
+2025-02-01,Nairobi,Online,Phones,407520,332160,17,15,75360
+2025-02-01,Nairobi,Online,Smart Home,159310,115080,14,13,44230
+2025-02-01,Nairobi,Online,Tablets,148860,127270,4,4,21590
+2025-02-01,Nairobi,Phone order,Accessories,14255,6540,11,10,7715
+2025-02-01,Nairobi,Phone order,Audio,11100,7220,2,2,3880
+2025-02-01,Nairobi,Phone order,Laptops,399750,364320,5,5,35430
+2025-02-01,Nairobi,Phone order,Phones,117360,97920,3,3,19440
+2025-02-01,Nairobi,Phone order,Smart Home,56080,40600,8,6,15480
+2025-02-01,Nairobi,Phone order,Tablets,49200,40340,1,1,8860
+2025-02-01,Nakuru,In-store,Accessories,62310,28750,40,26,33560
+2025-02-01,Nakuru,In-store,Audio,40650,27300,10,9,13350
+2025-02-01,Nakuru,In-store,Laptops,375900,343200,4,4,32700
+2025-02-01,Nakuru,In-store,Phones,420720,353280,12,10,67440
+2025-02-01,Nakuru,In-store,Smart Home,107680,76300,8,6,31380
+2025-02-01,Nakuru,In-store,Tablets,143600,124970,5,5,18630
+2025-02-01,Nakuru,Online,Accessories,33715,15660,18,12,18055
+2025-02-01,Nakuru,Online,Audio,29190,19120,7,5,10070
+2025-02-01,Nakuru,Online,Laptops,305100,290400,5,5,14700
+2025-02-01,Nakuru,Online,Phones,21600,17280,1,1,4320
+2025-02-01,Nakuru,Online,Smart Home,28800,20860,2,2,7940
+2025-02-01,Nakuru,Online,Tablets,86580,72160,2,2,14420
+2025-02-01,Nakuru,Phone order,Accessories,8860,4090,7,4,4770
+2025-02-01,Nakuru,Phone order,Audio,12180,8190,3,2,3990
+2025-02-01,Nakuru,Phone order,Laptops,379500,340560,3,3,38940
+2025-02-01,Nakuru,Phone order,Phones,105000,84480,4,4,20520
+2025-02-01,Nakuru,Phone order,Smart Home,19600,13720,2,1,5880
+2025-02-01,Nakuru,Phone order,Tablets,44280,40340,1,1,3940
+2025-03-01,Eldoret,In-store,Accessories,51160,23600,31,22,27560
+2025-03-01,Eldoret,In-store,Audio,59025,39380,8,8,19645
+2025-03-01,Eldoret,In-store,Laptops,240000,211200,3,3,28800
+2025-03-01,Eldoret,In-store,Phones,155400,128640,7,7,26760
+2025-03-01,Eldoret,In-store,Smart Home,100010,71260,9,7,28750
+2025-03-01,Eldoret,In-store,Tablets,98400,80690,2,2,17710
+2025-03-01,Eldoret,Online,Accessories,19025,8790,14,10,10235
+2025-03-01,Eldoret,Online,Audio,100890,68280,16,13,32610
+2025-03-01,Eldoret,Online,Laptops,102600,95040,1,1,7560
+2025-03-01,Eldoret,Online,Phones,144000,115200,4,4,28800
+2025-03-01,Eldoret,Online,Smart Home,21960,15820,3,3,6140
+2025-03-01,Eldoret,Online,Tablets,126800,103980,3,3,22820
+2025-03-01,Eldoret,Phone order,Accessories,10940,5200,5,3,5740
+2025-03-01,Eldoret,Phone order,Audio,15300,9940,3,3,5360
+2025-03-01,Eldoret,Phone order,Phones,63480,53760,4,4,9720
+2025-03-01,Eldoret,Phone order,Smart Home,36350,27160,5,4,9190
+2025-03-01,Eldoret,Phone order,Tablets,64740,55100,2,2,9640
+2025-03-01,Kisumu,In-store,Accessories,53490,24700,29,22,28790
+2025-03-01,Kisumu,In-store,Audio,100395,67270,15,13,33125
+2025-03-01,Kisumu,In-store,Laptops,498000,438240,5,5,59760
+2025-03-01,Kisumu,In-store,Phones,416760,343680,11,11,73080
+2025-03-01,Kisumu,In-store,Smart Home,157860,119280,16,11,38580
+2025-03-01,Kisumu,In-store,Tablets,88000,72160,2,2,15840
+2025-03-01,Kisumu,Online,Accessories,55060,25150,31,20,29910
+2025-03-01,Kisumu,Online,Audio,126240,84840,15,12,41400
+2025-03-01,Kisumu,Online,Laptops,632550,572880,7,7,59670
+2025-03-01,Kisumu,Online,Phones,378960,316800,13,13,62160
+2025-03-01,Kisumu,Online,Smart Home,117300,84140,14,10,33160
+2025-03-01,Kisumu,Online,Tablets,150280,127260,4,4,23020
+2025-03-01,Kisumu,Phone order,Accessories,13005,6380,6,4,6625
+2025-03-01,Kisumu,Phone order,Audio,28800,18710,3,2,10090
+2025-03-01,Kisumu,Phone order,Laptops,59400,58080,1,1,1320
+2025-03-01,Kisumu,Phone order,Phones,61320,49920,2,2,11400
+2025-03-01,Kisumu,Phone order,Smart Home,9800,6860,1,1,2940
+2025-03-01,Kisumu,Phone order,Tablets,77600,63630,2,2,13970
+2025-03-01,Mombasa,In-store,Accessories,96965,44610,59,38,52355
+2025-03-01,Mombasa,In-store,Audio,263385,176270,35,30,87115
+2025-03-01,Mombasa,In-store,Laptops,923850,823680,11,11,100170
+2025-03-01,Mombasa,In-store,Phones,774000,647040,29,28,126960
+2025-03-01,Mombasa,In-store,Smart Home,237790,168840,26,21,68950
+2025-03-01,Mombasa,In-store,Tablets,340920,286340,9,9,54580
+2025-03-01,Mombasa,Online,Accessories,32995,15040,18,12,17955
+2025-03-01,Mombasa,Online,Audio,50445,33160,7,7,17285
+2025-03-01,Mombasa,Online,Laptops,172650,155760,3,3,16890
+2025-03-01,Mombasa,Online,Phones,227760,192000,8,8,35760
+2025-03-01,Mombasa,Online,Smart Home,108250,78680,8,6,29570
+2025-03-01,Mombasa,Online,Tablets,66300,55100,2,2,11200
+2025-03-01,Mombasa,Phone order,Accessories,14080,6500,8,6,7580
+2025-03-01,Mombasa,Phone order,Audio,39330,27130,8,7,12200
+2025-03-01,Mombasa,Phone order,Laptops,66000,58080,1,1,7920
+2025-03-01,Mombasa,Phone order,Phones,168000,134400,6,5,33600
+2025-03-01,Mombasa,Phone order,Smart Home,29000,20300,4,3,8700
+2025-03-01,Nairobi,In-store,Accessories,185360,85610,102,63,99750
+2025-03-01,Nairobi,In-store,Audio,280590,187250,48,43,93340
+2025-03-01,Nairobi,In-store,Laptops,958350,881760,12,12,76590
+2025-03-01,Nairobi,In-store,Phones,1164480,963840,38,32,200640
+2025-03-01,Nairobi,In-store,Smart Home,283280,202860,32,27,80420
+2025-03-01,Nairobi,In-store,Tablets,609840,523810,17,17,86030
+2025-03-01,Nairobi,Online,Accessories,112400,52160,66,42,60240
+2025-03-01,Nairobi,Online,Audio,125910,83500,19,17,42410
+2025-03-01,Nairobi,Online,Laptops,593400,538560,8,8,54840
+2025-03-01,Nairobi,Online,Phones,441360,357120,10,10,84240
+2025-03-01,Nairobi,Online,Smart Home,142530,102900,15,11,39630
+2025-03-01,Nairobi,Online,Tablets,390640,326680,10,10,63960
+2025-03-01,Nairobi,Phone order,Accessories,17850,8530,10,9,9320
+2025-03-01,Nairobi,Phone order,Laptops,313200,285120,3,3,28080
+2025-03-01,Nairobi,Phone order,Phones,240720,195840,6,6,44880
+2025-03-01,Nairobi,Phone order,Smart Home,28680,20300,4,4,8380
+2025-03-01,Nairobi,Phone order,Tablets,26980,23290,1,1,3690
+2025-03-01,Nakuru,In-store,Accessories,81400,37410,42,27,43990
+2025-03-01,Nakuru,In-store,Audio,106755,70790,15,14,35965
+2025-03-01,Nakuru,In-store,Laptops,386250,361680,4,4,24570
+2025-03-01,Nakuru,In-store,Phones,384480,316800,13,12,67680
+2025-03-01,Nakuru,In-store,Smart Home,133420,94780,10,8,38640
+2025-03-01,Nakuru,In-store,Tablets,324860,271580,8,8,53280
+2025-03-01,Nakuru,Online,Accessories,21840,9990,18,11,11850
+2025-03-01,Nakuru,Online,Audio,9750,6440,3,3,3310
+2025-03-01,Nakuru,Online,Laptops,403950,366960,6,6,36990
+2025-03-01,Nakuru,Online,Phones,216000,172800,6,6,43200
+2025-03-01,Nakuru,Online,Smart Home,19600,13720,2,2,5880
+2025-03-01,Nakuru,Online,Tablets,56800,46580,2,2,10220
+2025-03-01,Nakuru,Phone order,Accessories,1700,760,2,2,940
+2025-03-01,Nakuru,Phone order,Audio,12300,8000,1,1,4300
+2025-03-01,Nakuru,Phone order,Phones,22800,19200,2,2,3600
+2025-03-01,Nakuru,Phone order,Smart Home,2700,2100,1,1,600
+2025-03-01,Nakuru,Phone order,Tablets,38800,31820,1,1,6980
+2025-04-01,Eldoret,In-store,Accessories,62465,28420,33,23,34045
+2025-04-01,Eldoret,In-store,Audio,125205,83270,17,16,41935
+2025-04-01,Eldoret,In-store,Laptops,256650,229680,3,3,26970
+2025-04-01,Eldoret,In-store,Phones,174720,145920,8,8,28800
+2025-04-01,Eldoret,In-store,Smart Home,144900,107380,16,12,37520
+2025-04-01,Eldoret,In-store,Tablets,56800,46580,2,2,10220
+2025-04-01,Eldoret,Online,Accessories,16345,7380,12,8,8965
+2025-04-01,Eldoret,Online,Audio,56400,36670,7,6,19730
+2025-04-01,Eldoret,Online,Laptops,322500,287760,4,4,34740
+2025-04-01,Eldoret,Online,Phones,55200,44160,3,3,11040
+2025-04-01,Eldoret,Online,Smart Home,39200,27440,4,4,11760
+2025-04-01,Eldoret,Online,Tablets,18000,14760,1,1,3240
+2025-04-01,Eldoret,Phone order,Accessories,12900,6160,5,3,6740
+2025-04-01,Eldoret,Phone order,Audio,1500,980,1,1,520
+2025-04-01,Eldoret,Phone order,Laptops,87000,76560,1,1,10440
+2025-04-01,Eldoret,Phone order,Phones,31440,26880,2,2,4560
+2025-04-01,Eldoret,Phone order,Smart Home,9800,6860,1,1,2940
+2025-04-01,Eldoret,Phone order,Tablets,95420,80690,2,2,14730
+2025-04-01,Kisumu,In-store,Accessories,51815,24010,30,20,27805
+2025-04-01,Kisumu,In-store,Audio,127785,86200,20,17,41585
+2025-04-01,Kisumu,In-store,Laptops,132000,116160,2,2,15840
+2025-04-01,Kisumu,In-store,Phones,224640,184320,8,8,40320
+2025-04-01,Kisumu,In-store,Smart Home,81160,57680,15,13,23480
+2025-04-01,Kisumu,In-store,Tablets,144800,118740,4,4,26060
+2025-04-01,Kisumu,Online,Accessories,39530,18410,29,18,21120
+2025-04-01,Kisumu,Online,Audio,59790,40980,15,11,18810
+2025-04-01,Kisumu,Online,Laptops,219000,192720,3,3,26280
+2025-04-01,Kisumu,Online,Phones,294000,241920,10,10,52080
+2025-04-01,Kisumu,Online,Smart Home,126580,91560,13,10,35020
+2025-04-01,Kisumu,Online,Tablets,141820,118740,4,4,23080
+2025-04-01,Kisumu,Phone order,Accessories,2280,1080,2,1,1200
+2025-04-01,Kisumu,Phone order,Laptops,132000,116160,2,2,15840
+2025-04-01,Kisumu,Phone order,Phones,72000,57600,2,2,14400
+2025-04-01,Kisumu,Phone order,Smart Home,50160,36960,4,3,13200
+2025-04-01,Mombasa,In-store,Accessories,166825,75780,83,53,91045
+2025-04-01,Mombasa,In-store,Audio,216300,144160,38,34,72140
+2025-04-01,Mombasa,In-store,Laptops,856800,768240,11,11,88560
+2025-04-01,Mombasa,In-store,Phones,984000,804480,35,30,179520
+2025-04-01,Mombasa,In-store,Smart Home,87450,65660,12,11,21790
+2025-04-01,Mombasa,In-store,Tablets,352460,305690,8,8,46770
+2025-04-01,Mombasa,Online,Accessories,58610,27210,33,21,31400
+2025-04-01,Mombasa,Online,Audio,50280,35100,9,9,15180
+2025-04-01,Mombasa,Online,Laptops,409500,364320,5,5,45180
+2025-04-01,Mombasa,Online,Phones,151920,130560,8,8,21360
+2025-04-01,Mombasa,Online,Smart Home,80380,56700,10,10,23680
+2025-04-01,Mombasa,Online,Tablets,174060,144320,4,4,29740
+2025-04-01,Mombasa,Phone order,Accessories,20045,9110,17,11,10935
+2025-04-01,Mombasa,Phone order,Audio,24060,16180,4,4,7880
+2025-04-01,Mombasa,Phone order,Laptops,276600,248160,3,3,28440
+2025-04-01,Mombasa,Phone order,Phones,50640,42240,2,2,8400
+2025-04-01,Mombasa,Phone order,Smart Home,70910,52220,9,7,18690
+2025-04-01,Mombasa,Phone order,Tablets,18000,14760,1,1,3240
+2025-04-01,Nairobi,In-store,Accessories,212145,97190,114,66,114955
+2025-04-01,Nairobi,In-store,Audio,251460,168910,40,40,82550
+2025-04-01,Nairobi,In-store,Laptops,1220550,1111440,15,15,109110
+2025-04-01,Nairobi,In-store,Phones,765120,622080,28,27,143040
+2025-04-01,Nairobi,In-store,Smart Home,411210,297360,43,36,113850
+2025-04-01,Nairobi,In-store,Tablets,716940,613050,19,19,103890
+2025-04-01,Nairobi,Online,Accessories,80705,37740,48,31,42965
+2025-04-01,Nairobi,Online,Audio,202995,136330,30,26,66665
+2025-04-01,Nairobi,Online,Laptops,693000,609840,7,7,83160
+2025-04-01,Nairobi,Online,Phones,1122600,913920,32,28,208680
+2025-04-01,Nairobi,Online,Smart Home,267150,190540,25,21,76610
+2025-04-01,Nairobi,Online,Tablets,312860,265350,7,7,47510
+2025-04-01,Nairobi,Phone order,Accessories,7885,3630,5,4,4255
+2025-04-01,Nairobi,Phone order,Audio,32460,21640,6,5,10820
+2025-04-01,Nairobi,Phone order,Laptops,281250,266640,3,3,14610
+2025-04-01,Nairobi,Phone order,Phones,96360,78720,5,4,17640
+2025-04-01,Nairobi,Phone order,Smart Home,88200,61740,9,5,26460
+2025-04-01,Nairobi,Phone order,Tablets,145360,127270,4,4,18090
+2025-04-01,Nakuru,In-store,Accessories,80160,36810,48,30,43350
+2025-04-01,Nakuru,In-store,Audio,115275,75880,22,20,39395
+2025-04-01,Nakuru,In-store,Laptops,438000,385440,6,6,52560
+2025-04-01,Nakuru,In-store,Phones,766680,631680,25,22,135000
+2025-04-01,Nakuru,In-store,Smart Home,82470,59640,8,7,22830
+2025-04-01,Nakuru,In-store,Tablets,190120,159070,5,5,31050
+2025-04-01,Nakuru,Online,Accessories,19700,8850,10,6,10850
+2025-04-01,Nakuru,Online,Audio,49170,32370,8,7,16800
+2025-04-01,Nakuru,Online,Laptops,216000,190080,2,2,25920
+2025-04-01,Nakuru,Online,Phones,298560,253440,12,10,45120
+2025-04-01,Nakuru,Online,Smart Home,6000,4200,2,2,1800
+2025-04-01,Nakuru,Online,Tablets,121160,101680,4,4,19480
+2025-04-01,Nakuru,Phone order,Accessories,47275,22240,22,11,25035
+2025-04-01,Nakuru,Phone order,Audio,43410,28670,6,5,14740
+2025-04-01,Nakuru,Phone order,Laptops,288750,266640,3,3,22110
+2025-04-01,Nakuru,Phone order,Phones,185160,149760,6,6,35400
+2025-04-01,Nakuru,Phone order,Smart Home,58250,40880,7,5,17370
+2025-05-01,Eldoret,In-store,Accessories,55745,25890,30,19,29855
+2025-05-01,Eldoret,In-store,Audio,86550,59500,16,16,27050
+2025-05-01,Eldoret,In-store,Laptops,319050,290400,5,5,28650
+2025-05-01,Eldoret,In-store,Phones,195120,159360,7,7,35760
+2025-05-01,Eldoret,In-store,Smart Home,252970,183680,24,18,69290
+2025-05-01,Eldoret,In-store,Tablets,246680,205660,7,7,41020
+2025-05-01,Eldoret,Online,Accessories,66165,30060,26,17,36105
+2025-05-01,Eldoret,Online,Audio,58905,39220,15,13,19685
+2025-05-01,Eldoret,Online,Laptops,108000,95040,1,1,12960
+2025-05-01,Eldoret,Online,Phones,230160,188160,6,6,42000
+2025-05-01,Eldoret,Online,Smart Home,41940,29820,4,3,12120
+2025-05-01,Eldoret,Online,Tablets,38800,31820,1,1,6980
+2025-05-01,Eldoret,Phone order,Accessories,15475,7100,12,8,8375
+2025-05-01,Eldoret,Phone order,Audio,48225,31410,7,7,16815
+2025-05-01,Eldoret,Phone order,Phones,51600,42240,2,2,9360
+2025-05-01,Eldoret,Phone order,Smart Home,16600,11620,1,1,4980
+2025-05-01,Eldoret,Phone order,Tablets,73340,63630,2,2,9710
+2025-05-01,Kisumu,In-store,Accessories,92505,43320,49,31,49185
+2025-05-01,Kisumu,In-store,Audio,112080,76270,17,17,35810
+2025-05-01,Kisumu,In-store,Laptops,290700,269280,4,4,21420
+2025-05-01,Kisumu,In-store,Phones,482160,399360,20,18,82800
+2025-05-01,Kisumu,In-store,Smart Home,174730,125860,18,14,48870
+2025-05-01,Kisumu,In-store,Tablets,328920,279460,12,12,49460
+2025-05-01,Kisumu,Online,Accessories,38530,17480,22,17,21050
+2025-05-01,Kisumu,Online,Audio,58620,39610,10,10,19010
+2025-05-01,Kisumu,Online,Phones,137880,115200,4,4,22680
+2025-05-01,Kisumu,Online,Smart Home,88830,64120,9,9,24710
+2025-05-01,Kisumu,Online,Tablets,245840,207950,6,6,37890
+2025-05-01,Kisumu,Phone order,Accessories,21105,9880,9,8,11225
+2025-05-01,Kisumu,Phone order,Audio,50325,34910,7,7,15415
+2025-05-01,Kisumu,Phone order,Laptops,300000,264000,2,2,36000
+2025-05-01,Kisumu,Phone order,Phones,104040,84480,4,4,19560
+2025-05-01,Kisumu,Phone order,Smart Home,19600,13720,2,2,5880
+2025-05-01,Kisumu,Phone order,Tablets,67200,55100,2,2,12100
+2025-05-01,Mombasa,In-store,Accessories,83520,38780,47,33,44740
+2025-05-01,Mombasa,In-store,Audio,185730,123450,24,21,62280
+2025-05-01,Mombasa,In-store,Laptops,911850,815760,8,8,96090
+2025-05-01,Mombasa,In-store,Phones,636000,537600,20,19,98400
+2025-05-01,Mombasa,In-store,Smart Home,201150,145040,26,19,56110
+2025-05-01,Mombasa,In-store,Tablets,540040,458540,12,12,81500
+2025-05-01,Mombasa,Online,Accessories,44260,20230,23,18,24030
+2025-05-01,Mombasa,Online,Audio,41985,28090,9,8,13895
+2025-05-01,Mombasa,Online,Laptops,461700,419760,5,5,41940
+2025-05-01,Mombasa,Online,Phones,404400,336000,15,12,68400
+2025-05-01,Mombasa,Online,Smart Home,50000,36400,6,6,13600
+2025-05-01,Mombasa,Online,Tablets,128060,110210,4,4,17850
+2025-05-01,Mombasa,Phone order,Accessories,14545,6700,6,5,7845
+2025-05-01,Mombasa,Phone order,Audio,38460,25920,5,4,12540
+2025-05-01,Mombasa,Phone order,Laptops,287850,266640,3,3,21210
+2025-05-01,Mombasa,Phone order,Phones,62400,49920,2,2,12480
+2025-05-01,Mombasa,Phone order,Smart Home,12250,8680,3,3,3570
+2025-05-01,Mombasa,Phone order,Tablets,76220,72160,2,2,4060
+2025-05-01,Nairobi,In-store,Accessories,166330,77020,110,74,89310
+2025-05-01,Nairobi,In-store,Audio,459210,304790,57,44,154420
+2025-05-01,Nairobi,In-store,Laptops,936750,826320,12,12,110430
+2025-05-01,Nairobi,In-store,Phones,1411560,1169280,49,44,242280
+2025-05-01,Nairobi,In-store,Smart Home,372940,271180,43,35,101760
+2025-05-01,Nairobi,In-store,Tablets,570400,474950,16,16,95450
+2025-05-01,Nairobi,Online,Accessories,97835,44820,53,39,53015
+2025-05-01,Nairobi,Online,Audio,104790,68830,13,10,35960
+2025-05-01,Nairobi,Online,Laptops,1081800,1013760,13,13,68040
+2025-05-01,Nairobi,Online,Phones,450120,372480,14,14,77640
+2025-05-01,Nairobi,Online,Smart Home,71930,52780,7,6,19150
+2025-05-01,Nairobi,Online,Tablets,155200,127260,4,4,27940
+2025-05-01,Nairobi,Phone order,Accessories,72535,33780,33,24,38755
+2025-05-01,Nairobi,Phone order,Audio,98745,66120,12,10,32625
+2025-05-01,Nairobi,Phone order,Laptops,108000,95040,1,1,12960
+2025-05-01,Nairobi,Phone order,Phones,375600,305280,15,13,70320
+2025-05-01,Nairobi,Phone order,Smart Home,108730,77840,11,10,30890
+2025-05-01,Nairobi,Phone order,Tablets,73000,61340,3,3,11660
+2025-05-01,Nakuru,In-store,Accessories,40140,18120,35,24,22020
+2025-05-01,Nakuru,In-store,Audio,55770,37650,8,8,18120
+2025-05-01,Nakuru,In-store,Laptops,502350,459360,6,6,42990
+2025-05-01,Nakuru,In-store,Phones,343080,282240,11,9,60840
+2025-05-01,Nakuru,In-store,Smart Home,100640,71960,15,12,28680
+2025-05-01,Nakuru,In-store,Tablets,178820,150560,5,5,28260
+2025-05-01,Nakuru,Online,Accessories,33040,14920,19,10,18120
+2025-05-01,Nakuru,Online,Audio,50505,33160,7,6,17345
+2025-05-01,Nakuru,Online,Laptops,170400,155760,3,3,14640
+2025-05-01,Nakuru,Online,Phones,169320,136320,7,6,33000
+2025-05-01,Nakuru,Online,Smart Home,69910,50680,6,6,19230
+2025-05-01,Nakuru,Online,Tablets,18000,14760,1,1,3240
+2025-05-01,Nakuru,Phone order,Accessories,20765,9480,10,6,11285
+2025-05-01,Nakuru,Phone order,Audio,50820,33950,6,5,16870
+2025-05-01,Nakuru,Phone order,Laptops,108000,95040,1,1,12960
+2025-05-01,Nakuru,Phone order,Phones,246000,197760,7,6,48240
+2025-05-01,Nakuru,Phone order,Tablets,18000,14760,1,1,3240
+2025-06-01,Eldoret,In-store,Accessories,81780,37640,46,31,44140
+2025-06-01,Eldoret,In-store,Audio,52050,34350,10,9,17700
+2025-06-01,Eldoret,In-store,Laptops,669000,588720,6,6,80280
+2025-06-01,Eldoret,In-store,Phones,886680,731520,25,22,155160
+2025-06-01,Eldoret,In-store,Smart Home,193740,142520,18,14,51220
+2025-06-01,Eldoret,In-store,Tablets,268620,222710,7,7,45910
+2025-06-01,Eldoret,Online,Accessories,11990,5600,11,9,6390
+2025-06-01,Eldoret,Online,Audio,31350,21450,4,4,9900
+2025-06-01,Eldoret,Online,Laptops,168600,153120,2,2,15480
+2025-06-01,Eldoret,Online,Phones,40800,32640,1,1,8160
+2025-06-01,Eldoret,Online,Smart Home,83420,59080,10,7,24340
+2025-06-01,Eldoret,Online,Tablets,86580,72160,2,2,14420
+2025-06-01,Eldoret,Phone order,Accessories,5200,2340,2,1,2860
+2025-06-01,Eldoret,Phone order,Audio,9120,6240,1,1,2880
+2025-06-01,Eldoret,Phone order,Laptops,66000,58080,1,1,7920
+2025-06-01,Eldoret,Phone order,Phones,21600,17280,1,1,4320
+2025-06-01,Eldoret,Phone order,Smart Home,12540,9240,1,1,3300
+2025-06-01,Eldoret,Phone order,Tablets,26980,23290,1,1,3690
+2025-06-01,Kisumu,In-store,Accessories,41570,18910,27,16,22660
+2025-06-01,Kisumu,In-store,Audio,102405,67470,17,14,34935
+2025-06-01,Kisumu,In-store,Laptops,820500,762960,9,9,57540
+2025-06-01,Kisumu,In-store,Phones,292800,238080,12,12,54720
+2025-06-01,Kisumu,In-store,Smart Home,150200,107660,15,13,42540
+2025-06-01,Kisumu,In-store,Tablets,172280,148250,6,6,24030
+2025-06-01,Kisumu,Online,Accessories,30180,13830,24,20,16350
+2025-06-01,Kisumu,Online,Audio,67920,45040,12,9,22880
+2025-06-01,Kisumu,Online,Laptops,441900,401280,5,5,40620
+2025-06-01,Kisumu,Online,Phones,301680,257280,14,12,44400
+2025-06-01,Kisumu,Online,Smart Home,18310,13160,4,4,5150
+2025-06-01,Kisumu,Online,Tablets,77600,63630,2,2,13970
+2025-06-01,Kisumu,Phone order,Accessories,8750,3940,5,4,4810
+2025-06-01,Kisumu,Phone order,Audio,24075,16190,4,4,7885
+2025-06-01,Kisumu,Phone order,Laptops,40500,39600,1,1,900
+2025-06-01,Kisumu,Phone order,Phones,93600,74880,3,3,18720
+2025-06-01,Kisumu,Phone order,Smart Home,6400,4480,1,1,1920
+2025-06-01,Kisumu,Phone order,Tablets,49200,40340,1,1,8860
+2025-06-01,Mombasa,In-store,Accessories,85410,40110,50,32,45300
+2025-06-01,Mombasa,In-store,Audio,115020,76230,17,17,38790
+2025-06-01,Mombasa,In-store,Laptops,445950,417120,4,4,28830
+2025-06-01,Mombasa,In-store,Phones,289080,236160,11,11,52920
+2025-06-01,Mombasa,In-store,Smart Home,285930,207200,25,21,78730
+2025-06-01,Mombasa,In-store,Tablets,203200,173850,6,6,29350
+2025-06-01,Mombasa,Online,Accessories,37640,17580,21,16,20060
+2025-06-01,Mombasa,Online,Audio,61785,41160,8,8,20625
+2025-06-01,Mombasa,Online,Laptops,319650,285120,3,3,34530
+2025-06-01,Mombasa,Online,Phones,437160,362880,13,12,74280
+2025-06-01,Mombasa,Online,Smart Home,125750,89740,11,9,36010
+2025-06-01,Mombasa,Online,Tablets,228000,186960,4,4,41040
+2025-06-01,Mombasa,Phone order,Accessories,8340,3770,7,5,4570
+2025-06-01,Mombasa,Phone order,Audio,4200,2730,1,1,1470
+2025-06-01,Mombasa,Phone order,Laptops,150000,132000,1,1,18000
+2025-06-01,Mombasa,Phone order,Phones,154560,128640,7,6,25920
+2025-06-01,Mombasa,Phone order,Smart Home,46400,32480,3,2,13920
+2025-06-01,Nairobi,In-store,Accessories,167595,78550,94,63,89045
+2025-06-01,Nairobi,In-store,Audio,257160,173600,43,37,83560
+2025-06-01,Nairobi,In-store,Laptops,1064100,971520,11,11,92580
+2025-06-01,Nairobi,In-store,Phones,848520,700800,29,29,147720
+2025-06-01,Nairobi,In-store,Smart Home,451950,323960,50,37,127990
+2025-06-01,Nairobi,In-store,Tablets,524700,445430,14,14,79270
+2025-06-01,Nairobi,Online,Accessories,93945,43190,54,37,50755
+2025-06-01,Nairobi,Online,Audio,172095,113130,26,21,58965
+2025-06-01,Nairobi,Online,Laptops,635250,578160,9,9,57090
+2025-06-01,Nairobi,Online,Phones,988920,810240,34,28,178680
+2025-06-01,Nairobi,Online,Smart Home,147940,105840,13,10,42100
+2025-06-01,Nairobi,Online,Tablets,369640,307340,11,11,62300
+2025-06-01,Nairobi,Phone order,Accessories,30655,14220,20,14,16435
+2025-06-01,Nairobi,Phone order,Audio,53280,36080,10,10,17200
+2025-06-01,Nairobi,Phone order,Laptops,269100,248160,3,3,20940
+2025-06-01,Nairobi,Phone order,Phones,131640,107520,4,4,24120
+2025-06-01,Nairobi,Phone order,Smart Home,31680,22400,5,4,9280
+2025-06-01,Nairobi,Phone order,Tablets,38800,31820,1,1,6980
+2025-06-01,Nakuru,In-store,Accessories,66475,30640,33,23,35835
+2025-06-01,Nakuru,In-store,Audio,237090,159380,32,26,77710
+2025-06-01,Nakuru,In-store,Laptops,1029600,918720,12,12,110880
+2025-06-01,Nakuru,In-store,Phones,464280,380160,14,14,84120
+2025-06-01,Nakuru,In-store,Smart Home,76010,53760,12,11,22250
+2025-06-01,Nakuru,In-store,Tablets,204380,173850,6,6,30530
+2025-06-01,Nakuru,Online,Accessories,23355,10670,14,10,12685
+2025-06-01,Nakuru,Online,Audio,43530,29630,7,6,13900
+2025-06-01,Nakuru,Online,Laptops,237000,208560,2,2,28440
+2025-06-01,Nakuru,Online,Phones,244200,197760,7,7,46440
+2025-06-01,Nakuru,Online,Smart Home,70840,53060,6,6,17780
+2025-06-01,Nakuru,Online,Tablets,71580,61340,3,3,10240
+2025-06-01,Nakuru,Phone order,Accessories,4970,2270,6,3,2700
+2025-06-01,Nakuru,Phone order,Audio,13725,8980,2,2,4745
+2025-06-01,Nakuru,Phone order,Phones,34800,28800,3,2,6000
+2025-06-01,Nakuru,Phone order,Smart Home,66820,50680,6,5,16140
+2025-07-01,Eldoret,In-store,Accessories,28795,13370,22,15,15425
+2025-07-01,Eldoret,In-store,Audio,123135,80550,16,14,42585
+2025-07-01,Eldoret,In-store,Laptops,453000,398640,4,4,54360
+2025-07-01,Eldoret,In-store,Phones,460800,384000,16,15,76800
+2025-07-01,Eldoret,In-store,Smart Home,173140,125580,19,16,47560
+2025-07-01,Eldoret,In-store,Tablets,113600,93160,4,4,20440
+2025-07-01,Eldoret,Online,Accessories,22765,10400,17,9,12365
+2025-07-01,Eldoret,Online,Audio,74040,49350,11,9,24690
+2025-07-01,Eldoret,Online,Laptops,97200,95040,1,1,2160
+2025-07-01,Eldoret,Online,Phones,282000,240000,9,9,42000
+2025-07-01,Eldoret,Online,Smart Home,119200,85260,10,7,33940
+2025-07-01,Eldoret,Online,Tablets,168640,148250,6,6,20390
+2025-07-01,Eldoret,Phone order,Accessories,8075,3810,3,2,4265
+2025-07-01,Eldoret,Phone order,Audio,1425,980,1,1,445
+2025-07-01,Eldoret,Phone order,Smart Home,6400,4480,1,1,1920
+2025-07-01,Eldoret,Phone order,Tablets,28400,23290,1,1,5110
+2025-07-01,Kisumu,In-store,Accessories,86360,39400,44,29,46960
+2025-07-01,Kisumu,In-store,Audio,189975,126570,29,23,63405
+2025-07-01,Kisumu,In-store,Laptops,532950,480480,7,7,52470
+2025-07-01,Kisumu,In-store,Phones,387600,314880,12,10,72720
+2025-07-01,Kisumu,In-store,Smart Home,108690,79380,14,12,29310
+2025-07-01,Kisumu,In-store,Tablets,252700,207950,6,6,44750
+2025-07-01,Kisumu,Online,Accessories,35235,16250,22,17,18985
+2025-07-01,Kisumu,Online,Audio,72180,49330,11,9,22850
+2025-07-01,Kisumu,Online,Laptops,145350,134640,2,2,10710
+2025-07-01,Kisumu,Online,Phones,214200,174720,7,6,39480
+2025-07-01,Kisumu,Online,Smart Home,52000,36400,6,5,15600
+2025-07-01,Kisumu,Online,Tablets,53960,46580,2,2,7380
+2025-07-01,Kisumu,Phone order,Accessories,9520,4390,7,4,5130
+2025-07-01,Kisumu,Phone order,Audio,40200,26910,6,6,13290
+2025-07-01,Kisumu,Phone order,Phones,84000,67200,3,3,16800
+2025-07-01,Kisumu,Phone order,Smart Home,33560,25340,3,2,8220
+2025-07-01,Mombasa,In-store,Accessories,102200,47290,61,39,54910
+2025-07-01,Mombasa,In-store,Audio,77925,52460,16,15,25465
+2025-07-01,Mombasa,In-store,Laptops,533550,483120,8,8,50430
+2025-07-01,Mombasa,In-store,Phones,656640,535680,23,20,120960
+2025-07-01,Mombasa,In-store,Smart Home,139670,101500,20,15,38170
+2025-07-01,Mombasa,In-store,Tablets,321360,271580,8,8,49780
+2025-07-01,Mombasa,Online,Accessories,67725,31310,36,26,36415
+2025-07-01,Mombasa,Online,Audio,100695,67490,17,16,33205
+2025-07-01,Mombasa,Online,Laptops,264000,232320,4,4,31680
+2025-07-01,Mombasa,Online,Phones,413400,341760,14,13,71640
+2025-07-01,Mombasa,Online,Smart Home,35800,25060,4,4,10740
+2025-07-01,Mombasa,Online,Tablets,152500,127260,4,4,25240
+2025-07-01,Mombasa,Phone order,Accessories,21200,9490,13,7,11710
+2025-07-01,Mombasa,Phone order,Audio,33525,22440,5,5,11085
+2025-07-01,Mombasa,Phone order,Laptops,108000,95040,1,1,12960
+2025-07-01,Mombasa,Phone order,Phones,296640,243840,7,6,52800
+2025-07-01,Mombasa,Phone order,Smart Home,29840,22960,3,3,6880
+2025-07-01,Mombasa,Phone order,Tablets,108800,89220,2,2,19580
+2025-07-01,Nairobi,In-store,Accessories,215375,100250,108,73,115125
+2025-07-01,Nairobi,In-store,Audio,332595,223890,46,43,108705
+2025-07-01,Nairobi,In-store,Laptops,1738500,1584000,19,19,154500
+2025-07-01,Nairobi,In-store,Phones,1343400,1100160,45,38,243240
+2025-07-01,Nairobi,In-store,Smart Home,345850,245840,40,33,100010
+2025-07-01,Nairobi,In-store,Tablets,668740,553990,15,15,114750
+2025-07-01,Nairobi,Online,Accessories,63170,29360,30,25,33810
+2025-07-01,Nairobi,Online,Audio,120690,80740,18,14,39950
+2025-07-01,Nairobi,Online,Laptops,437250,403920,6,6,33330
+2025-07-01,Nairobi,Online,Phones,385680,314880,16,15,70800
+2025-07-01,Nairobi,Online,Smart Home,269830,195020,26,21,74810
+2025-07-01,Nairobi,Online,Tablets,347940,290940,7,7,57000
+2025-07-01,Nairobi,Phone order,Accessories,33410,15300,22,11,18110
+2025-07-01,Nairobi,Phone order,Audio,72555,47370,9,8,25185
+2025-07-01,Nairobi,Phone order,Laptops,198000,174240,3,3,23760
+2025-07-01,Nairobi,Phone order,Phones,157320,126720,6,5,30600
+2025-07-01,Nairobi,Phone order,Smart Home,73420,52780,7,7,20640
+2025-07-01,Nairobi,Phone order,Tablets,103160,86920,3,3,16240
+2025-07-01,Nakuru,In-store,Accessories,70835,32420,38,23,38415
+2025-07-01,Nakuru,In-store,Audio,114015,75070,23,20,38945
+2025-07-01,Nakuru,In-store,Laptops,543300,496320,6,6,46980
+2025-07-01,Nakuru,In-store,Phones,1036440,865920,31,26,170520
+2025-07-01,Nakuru,In-store,Smart Home,195800,139580,20,17,56220
+2025-07-01,Nakuru,In-store,Tablets,88000,72160,2,2,15840
+2025-07-01,Nakuru,Online,Accessories,25185,11630,14,11,13555
+2025-07-01,Nakuru,Online,Audio,110520,73150,12,11,37370
+2025-07-01,Nakuru,Online,Laptops,240000,211200,3,3,28800
+2025-07-01,Nakuru,Online,Phones,339600,272640,10,9,66960
+2025-07-01,Nakuru,Online,Smart Home,68060,50400,7,5,17660
+2025-07-01,Nakuru,Online,Tablets,25560,23290,1,1,2270
+2025-07-01,Nakuru,Phone order,Accessories,6200,2770,4,3,3430
+2025-07-01,Nakuru,Phone order,Audio,44295,29650,7,5,14645
+2025-07-01,Nakuru,Phone order,Laptops,150000,132000,1,1,18000
+2025-07-01,Nakuru,Phone order,Phones,21600,17280,1,1,4320
+2025-07-01,Nakuru,Phone order,Smart Home,11520,8960,2,1,2560
+2025-07-01,Nakuru,Phone order,Tablets,38800,31820,1,1,6980
+2025-08-01,Eldoret,In-store,Accessories,85645,38770,37,25,46875
+2025-08-01,Eldoret,In-store,Audio,143595,95190,22,19,48405
+2025-08-01,Eldoret,In-store,Laptops,1042800,953040,11,11,89760
+2025-08-01,Eldoret,In-store,Phones,246960,203520,10,8,43440
+2025-08-01,Eldoret,In-store,Smart Home,97200,69860,14,11,27340
+2025-08-01,Eldoret,In-store,Tablets,166660,139730,6,6,26930
+2025-08-01,Eldoret,Online,Accessories,19390,8910,16,11,10480
+2025-08-01,Eldoret,Online,Audio,68055,45050,12,11,23005
+2025-08-01,Eldoret,Online,Laptops,408750,361680,4,4,47070
+2025-08-01,Eldoret,Online,Phones,190320,153600,8,7,36720
+2025-08-01,Eldoret,Online,Smart Home,53520,40880,7,5,12640
+2025-08-01,Eldoret,Online,Tablets,74620,63630,2,2,10990
+2025-08-01,Eldoret,Phone order,Accessories,22050,10220,12,8,11830
+2025-08-01,Eldoret,Phone order,Audio,44745,29450,5,5,15295
+2025-08-01,Eldoret,Phone order,Smart Home,23000,16100,2,2,6900
+2025-08-01,Kisumu,In-store,Accessories,94175,43750,58,36,50425
+2025-08-01,Kisumu,In-store,Audio,69390,45270,14,13,24120
+2025-08-01,Kisumu,In-store,Laptops,650700,575520,8,8,75180
+2025-08-01,Kisumu,In-store,Phones,489600,395520,14,11,94080
+2025-08-01,Kisumu,In-store,Smart Home,191680,140840,24,22,50840
+2025-08-01,Kisumu,In-store,Tablets,591600,507410,13,13,84190
+2025-08-01,Kisumu,Online,Accessories,30050,14110,21,13,15940
+2025-08-01,Kisumu,Online,Audio,78660,53620,10,9,25040
+2025-08-01,Kisumu,Online,Laptops,541500,480480,7,7,61020
+2025-08-01,Kisumu,Online,Phones,463320,384000,12,11,79320
+2025-08-01,Kisumu,Online,Smart Home,40880,29540,5,5,11340
+2025-08-01,Kisumu,Online,Tablets,65400,55100,2,2,10300
+2025-08-01,Kisumu,Phone order,Accessories,4975,2240,3,3,2735
+2025-08-01,Kisumu,Phone order,Audio,26100,17170,5,4,8930
+2025-08-01,Kisumu,Phone order,Phones,84000,67200,3,3,16800
+2025-08-01,Kisumu,Phone order,Smart Home,34520,25060,4,3,9460
+2025-08-01,Mombasa,In-store,Accessories,80230,38310,49,28,41920
+2025-08-01,Mombasa,In-store,Audio,164445,108080,28,22,56365
+2025-08-01,Mombasa,In-store,Laptops,864450,789360,12,12,75090
+2025-08-01,Mombasa,In-store,Phones,360960,299520,12,12,61440
+2025-08-01,Mombasa,In-store,Smart Home,223500,161980,25,20,61520
+2025-08-01,Mombasa,In-store,Tablets,346200,292590,10,10,53610
+2025-08-01,Mombasa,Online,Accessories,41575,18700,26,15,22875
+2025-08-01,Mombasa,Online,Audio,91065,60070,13,11,30995
+2025-08-01,Mombasa,Online,Laptops,530550,480480,7,7,50070
+2025-08-01,Mombasa,Online,Phones,418800,347520,13,13,71280
+2025-08-01,Mombasa,Online,Smart Home,92960,67760,13,10,25200
+2025-08-01,Mombasa,Online,Tablets,186600,154490,7,7,32110
+2025-08-01,Mombasa,Phone order,Accessories,9335,4400,7,5,4935
+2025-08-01,Mombasa,Phone order,Audio,80625,54610,11,7,26015
+2025-08-01,Mombasa,Phone order,Laptops,216000,190080,2,2,25920
+2025-08-01,Mombasa,Phone order,Phones,22800,19200,2,2,3600
+2025-08-01,Mombasa,Phone order,Smart Home,42600,29820,4,3,12780
+2025-08-01,Nairobi,In-store,Accessories,199725,92040,98,67,107685
+2025-08-01,Nairobi,In-store,Audio,291225,195450,42,35,95775
+2025-08-01,Nairobi,In-store,Laptops,1418700,1283040,17,17,135660
+2025-08-01,Nairobi,In-store,Phones,1398480,1167360,52,45,231120
+2025-08-01,Nairobi,In-store,Smart Home,249750,179060,32,26,70690
+2025-08-01,Nairobi,In-store,Tablets,478460,401140,11,11,77320
+2025-08-01,Nairobi,Online,Accessories,110355,51580,59,38,58775
+2025-08-01,Nairobi,Online,Audio,177030,120510,30,25,56520
+2025-08-01,Nairobi,Online,Laptops,213450,192720,3,3,20730
+2025-08-01,Nairobi,Online,Phones,782880,647040,21,19,135840
+2025-08-01,Nairobi,Online,Smart Home,99540,73360,10,8,26180
+2025-08-01,Nairobi,Online,Tablets,160480,133500,5,5,26980
+2025-08-01,Nairobi,Phone order,Accessories,58230,26470,24,17,31760
+2025-08-01,Nairobi,Phone order,Audio,52080,35110,9,8,16970
+2025-08-01,Nairobi,Phone order,Laptops,216000,190080,2,2,25920
+2025-08-01,Nairobi,Phone order,Phones,321480,259200,11,9,62280
+2025-08-01,Nairobi,Phone order,Smart Home,155120,114800,15,14,40320
+2025-08-01,Nairobi,Phone order,Tablets,43180,38050,2,2,5130
+2025-08-01,Nakuru,In-store,Accessories,51050,23180,25,20,27870
+2025-08-01,Nakuru,In-store,Audio,94335,64340,12,12,29995
+2025-08-01,Nakuru,In-store,Laptops,395850,361680,4,4,34170
+2025-08-01,Nakuru,In-store,Phones,754200,614400,20,20,139800
+2025-08-01,Nakuru,In-store,Smart Home,91770,67760,13,11,24010
+2025-08-01,Nakuru,In-store,Tablets,280400,233540,6,6,46860
+2025-08-01,Nakuru,Online,Accessories,25375,11620,14,12,13755
+2025-08-01,Nakuru,Online,Audio,101175,68830,13,11,32345
+2025-08-01,Nakuru,Online,Laptops,235350,213840,4,4,21510
+2025-08-01,Nakuru,Online,Phones,221760,180480,10,8,41280
+2025-08-01,Nakuru,Online,Smart Home,95140,68880,9,6,26260
+2025-08-01,Nakuru,Online,Tablets,70000,57400,1,1,12600
+2025-08-01,Nakuru,Phone order,Accessories,13205,6140,5,3,7065
+2025-08-01,Nakuru,Phone order,Audio,32655,21460,4,4,11195
+2025-08-01,Nakuru,Phone order,Phones,52800,42240,2,2,10560
+2025-09-01,Eldoret,In-store,Accessories,31780,14600,19,14,17180
+2025-09-01,Eldoret,In-store,Audio,29295,20090,8,7,9205
+2025-09-01,Eldoret,In-store,Laptops,493650,438240,5,5,55410
+2025-09-01,Eldoret,In-store,Phones,393000,326400,14,13,66600
+2025-09-01,Eldoret,In-store,Smart Home,113140,79660,13,13,33480
+2025-09-01,Eldoret,In-store,Tablets,159640,135790,4,4,23850
+2025-09-01,Eldoret,Online,Accessories,37900,17240,18,12,20660
+2025-09-01,Eldoret,Online,Audio,46155,30260,13,11,15895
+2025-09-01,Eldoret,Online,Laptops,108000,95040,1,1,12960
+2025-09-01,Eldoret,Online,Phones,178920,149760,6,5,29160
+2025-09-01,Eldoret,Online,Smart Home,25450,17920,4,4,7530
+2025-09-01,Eldoret,Online,Tablets,18000,14760,1,1,3240
+2025-09-01,Eldoret,Phone order,Accessories,12340,5660,7,3,6680
+2025-09-01,Eldoret,Phone order,Audio,21900,14230,2,2,7670
+2025-09-01,Eldoret,Phone order,Laptops,108000,95040,1,1,12960
+2025-09-01,Eldoret,Phone order,Phones,142320,117120,5,5,25200
+2025-09-01,Eldoret,Phone order,Smart Home,61500,43260,7,5,18240
+2025-09-01,Eldoret,Phone order,Tablets,28400,23290,1,1,5110
+2025-09-01,Kisumu,In-store,Accessories,78320,36050,39,31,42270
+2025-09-01,Kisumu,In-store,Audio,135435,89710,20,20,45725
+2025-09-01,Kisumu,In-store,Laptops,957000,863280,12,12,93720
+2025-09-01,Kisumu,In-store,Phones,726720,610560,22,20,116160
+2025-09-01,Kisumu,In-store,Smart Home,208000,148540,22,20,59460
+2025-09-01,Kisumu,In-store,Tablets,664460,560220,16,16,104240
+2025-09-01,Kisumu,Online,Accessories,14260,6510,8,7,7750
+2025-09-01,Kisumu,Online,Audio,52005,34340,10,9,17665
+2025-09-01,Kisumu,Online,Laptops,90000,79200,2,2,10800
+2025-09-01,Kisumu,Online,Phones,435000,370560,13,11,64440
+2025-09-01,Kisumu,Online,Smart Home,46000,32200,4,4,13800
+2025-09-01,Kisumu,Online,Tablets,52020,46580,2,2,5440
+2025-09-01,Kisumu,Phone order,Accessories,13075,6100,9,5,6975
+2025-09-01,Kisumu,Phone order,Audio,39825,25940,5,4,13885
+2025-09-01,Kisumu,Phone order,Laptops,195000,171600,2,2,23400
+2025-09-01,Kisumu,Phone order,Phones,33600,26880,2,2,6720
+2025-09-01,Kisumu,Phone order,Smart Home,26400,18480,2,1,7920
+2025-09-01,Kisumu,Phone order,Tablets,198400,169910,4,4,28490
+2025-09-01,Mombasa,In-store,Accessories,113025,52920,54,29,60105
+2025-09-01,Mombasa,In-store,Audio,122400,81570,26,22,40830
+2025-09-01,Mombasa,In-store,Laptops,399000,364320,5,5,34680
+2025-09-01,Mombasa,In-store,Phones,491280,408960,13,12,82320
+2025-09-01,Mombasa,In-store,Smart Home,227140,163100,21,19,64040
+2025-09-01,Mombasa,In-store,Tablets,342600,292590,10,10,50010
+2025-09-01,Mombasa,Online,Accessories,53735,24820,28,15,28915
+2025-09-01,Mombasa,Online,Audio,73365,48360,10,8,25005
+2025-09-01,Mombasa,Online,Laptops,261750,232320,4,4,29430
+2025-09-01,Mombasa,Online,Phones,451320,376320,12,9,75000
+2025-09-01,Mombasa,Online,Smart Home,64200,47740,8,6,16460
+2025-09-01,Mombasa,Online,Tablets,165500,144320,4,4,21180
+2025-09-01,Mombasa,Phone order,Accessories,31225,14580,16,9,16645
+2025-09-01,Mombasa,Phone order,Audio,35940,24960,4,3,10980
+2025-09-01,Mombasa,Phone order,Smart Home,86860,61460,10,7,25400
+2025-09-01,Mombasa,Phone order,Tablets,17100,14760,1,1,2340
+2025-09-01,Nairobi,In-store,Accessories,177130,81500,93,61,95630
+2025-09-01,Nairobi,In-store,Audio,240900,161680,38,34,79220
+2025-09-01,Nairobi,In-store,Laptops,1426050,1298880,16,16,127170
+2025-09-01,Nairobi,In-store,Phones,1052640,852480,32,31,200160
+2025-09-01,Nairobi,In-store,Smart Home,227400,163100,21,18,64300
+2025-09-01,Nairobi,In-store,Tablets,597900,509060,16,16,88840
+2025-09-01,Nairobi,Online,Accessories,96735,43790,51,33,52945
+2025-09-01,Nairobi,Online,Audio,189660,126990,33,26,62670
+2025-09-01,Nairobi,Online,Laptops,661350,612480,8,8,48870
+2025-09-01,Nairobi,Online,Phones,664080,537600,20,18,126480
+2025-09-01,Nairobi,Online,Smart Home,169440,122640,21,15,46800
+2025-09-01,Nairobi,Online,Tablets,325200,273880,7,7,51320
+2025-09-01,Nairobi,Phone order,Accessories,26855,12550,14,10,14305
+2025-09-01,Nairobi,Phone order,Audio,27840,18720,3,3,9120
+2025-09-01,Nairobi,Phone order,Laptops,171450,155760,3,3,15690
+2025-09-01,Nairobi,Phone order,Phones,333960,270720,13,11,63240
+2025-09-01,Nairobi,Phone order,Smart Home,41850,32200,4,3,9650
+2025-09-01,Nairobi,Phone order,Tablets,116760,101680,4,4,15080
+2025-09-01,Nakuru,In-store,Accessories,59530,27000,38,25,32530
+2025-09-01,Nakuru,In-store,Audio,158790,107050,18,16,51740
+2025-09-01,Nakuru,In-store,Laptops,978150,879120,11,11,99030
+2025-09-01,Nakuru,In-store,Phones,590760,491520,20,16,99240
+2025-09-01,Nakuru,In-store,Smart Home,153950,109480,17,15,44470
+2025-09-01,Nakuru,In-store,Tablets,408960,339810,8,8,69150
+2025-09-01,Nakuru,Online,Accessories,36405,16810,19,13,19595
+2025-09-01,Nakuru,Online,Audio,37770,25570,10,9,12200
+2025-09-01,Nakuru,Online,Laptops,237150,229680,3,3,7470
+2025-09-01,Nakuru,Online,Phones,401040,330240,12,12,70800
+2025-09-01,Nakuru,Online,Smart Home,140900,101640,11,8,39260
+2025-09-01,Nakuru,Online,Tablets,134740,112500,3,3,22240
+2025-09-01,Nakuru,Phone order,Accessories,25495,11710,13,9,13785
+2025-09-01,Nakuru,Phone order,Audio,30510,20300,10,7,10210
+2025-09-01,Nakuru,Phone order,Phones,81360,67200,3,3,14160
+2025-09-01,Nakuru,Phone order,Smart Home,62600,43820,5,4,18780
+2025-09-01,Nakuru,Phone order,Tablets,54100,46580,2,2,7520
+2025-10-01,Eldoret,In-store,Accessories,60580,28680,34,21,31900
+2025-10-01,Eldoret,In-store,Audio,141540,93800,17,15,47740
+2025-10-01,Eldoret,In-store,Laptops,156600,153120,2,2,3480
+2025-10-01,Eldoret,In-store,Phones,322800,268800,12,11,54000
+2025-10-01,Eldoret,In-store,Smart Home,125490,88620,15,14,36870
+2025-10-01,Eldoret,In-store,Tablets,147620,124970,5,5,22650
+2025-10-01,Eldoret,Online,Accessories,58710,27470,30,18,31240
+2025-10-01,Eldoret,Online,Audio,39210,25940,5,5,13270
+2025-10-01,Eldoret,Online,Laptops,350700,324720,4,4,25980
+2025-10-01,Eldoret,Online,Phones,375240,307200,12,12,68040
+2025-10-01,Eldoret,Online,Smart Home,99880,73640,9,9,26240
+2025-10-01,Eldoret,Online,Tablets,175000,152850,4,4,22150
+2025-10-01,Eldoret,Phone order,Accessories,10700,4790,6,4,5910
+2025-10-01,Eldoret,Phone order,Audio,16275,10730,2,2,5545
+2025-10-01,Eldoret,Phone order,Phones,52800,42240,2,2,10560
+2025-10-01,Eldoret,Phone order,Smart Home,20000,14000,1,1,6000
+2025-10-01,Eldoret,Phone order,Tablets,94900,80690,2,2,14210
+2025-10-01,Kisumu,In-store,Accessories,76130,34500,36,24,41630
+2025-10-01,Kisumu,In-store,Audio,198720,133770,31,26,64950
+2025-10-01,Kisumu,In-store,Laptops,348000,306240,4,4,41760
+2025-10-01,Kisumu,In-store,Phones,527520,439680,17,15,87840
+2025-10-01,Kisumu,In-store,Smart Home,239670,171780,24,23,67890
+2025-10-01,Kisumu,In-store,Tablets,254860,214190,7,7,40670
+2025-10-01,Kisumu,Online,Accessories,41985,19720,25,14,22265
+2025-10-01,Kisumu,Online,Audio,66255,43310,12,12,22945
+2025-10-01,Kisumu,Online,Laptops,82650,76560,1,1,6090
+2025-10-01,Kisumu,Online,Phones,328680,266880,11,11,61800
+2025-10-01,Kisumu,Online,Smart Home,99460,70980,10,9,28480
+2025-10-01,Kisumu,Online,Tablets,189200,155140,3,3,34060
+2025-10-01,Kisumu,Phone order,Accessories,7540,3550,6,4,3990
+2025-10-01,Kisumu,Phone order,Audio,45120,29860,9,7,15260
+2025-10-01,Kisumu,Phone order,Laptops,122100,116160,2,2,5940
+2025-10-01,Kisumu,Phone order,Phones,86400,69120,4,4,17280
+2025-10-01,Kisumu,Phone order,Smart Home,19200,13440,3,3,5760
+2025-10-01,Mombasa,In-store,Accessories,81350,37650,46,31,43700
+2025-10-01,Mombasa,In-store,Audio,149625,98290,27,24,51335
+2025-10-01,Mombasa,In-store,Laptops,885000,807840,12,12,77160
+2025-10-01,Mombasa,In-store,Phones,699720,570240,25,22,129480
+2025-10-01,Mombasa,In-store,Smart Home,313110,224980,38,32,88130
+2025-10-01,Mombasa,In-store,Tablets,435200,356850,8,8,78350
+2025-10-01,Mombasa,Online,Accessories,71740,32850,40,28,38890
+2025-10-01,Mombasa,Online,Audio,108825,74320,15,14,34505
+2025-10-01,Mombasa,Online,Laptops,235050,229680,3,3,5370
+2025-10-01,Mombasa,Online,Phones,360600,311040,14,12,49560
+2025-10-01,Mombasa,Online,Smart Home,138610,97580,17,14,41030
+2025-10-01,Mombasa,Online,Tablets,118380,103970,3,3,14410
+2025-10-01,Mombasa,Phone order,Accessories,14250,6600,7,4,7650
+2025-10-01,Mombasa,Phone order,Audio,34500,22430,5,4,12070
+2025-10-01,Mombasa,Phone order,Laptops,87000,76560,1,1,10440
+2025-10-01,Mombasa,Phone order,Phones,169200,140160,5,4,29040
+2025-10-01,Mombasa,Phone order,Smart Home,55800,39060,5,4,16740
+2025-10-01,Nairobi,In-store,Accessories,168105,77340,86,58,90765
+2025-10-01,Nairobi,In-store,Audio,276855,183360,35,32,93495
+2025-10-01,Nairobi,In-store,Laptops,1393200,1280400,16,16,112800
+2025-10-01,Nairobi,In-store,Phones,1585920,1303680,51,50,282240
+2025-10-01,Nairobi,In-store,Smart Home,402530,286860,38,30,115670
+2025-10-01,Nairobi,In-store,Tablets,609400,519230,19,19,90170
+2025-10-01,Nairobi,Online,Accessories,110930,51530,66,46,59400
+2025-10-01,Nairobi,Online,Audio,206700,139830,30,26,66870
+2025-10-01,Nairobi,Online,Laptops,943650,858000,10,10,85650
+2025-10-01,Nairobi,Online,Phones,605760,504960,23,19,100800
+2025-10-01,Nairobi,Online,Smart Home,315770,224560,31,28,91210
+2025-10-01,Nairobi,Online,Tablets,199980,173850,6,6,26130
+2025-10-01,Nairobi,Phone order,Accessories,74820,34180,39,23,40640
+2025-10-01,Nairobi,Phone order,Audio,58875,40560,11,9,18315
+2025-10-01,Nairobi,Phone order,Laptops,526200,480480,7,7,45720
+2025-10-01,Nairobi,Phone order,Phones,401520,326400,14,13,75120
+2025-10-01,Nairobi,Phone order,Smart Home,139760,98980,12,10,40780
+2025-10-01,Nairobi,Phone order,Tablets,153780,127270,4,4,26510
+2025-10-01,Nakuru,In-store,Accessories,92700,42250,44,30,50450
+2025-10-01,Nakuru,In-store,Audio,117285,78010,17,16,39275
+2025-10-01,Nakuru,In-store,Laptops,462600,419760,5,5,42840
+2025-10-01,Nakuru,In-store,Phones,572040,472320,18,16,99720
+2025-10-01,Nakuru,In-store,Smart Home,258550,186620,22,17,71930
+2025-10-01,Nakuru,In-store,Tablets,161000,133500,5,5,27500
+2025-10-01,Nakuru,Online,Accessories,27745,12610,17,14,15135
+2025-10-01,Nakuru,Online,Audio,85620,57150,10,8,28470
+2025-10-01,Nakuru,Online,Laptops,341550,306240,4,4,35310
+2025-10-01,Nakuru,Online,Phones,329280,272640,10,9,56640
+2025-10-01,Nakuru,Online,Smart Home,77530,54600,9,8,22930
+2025-10-01,Nakuru,Online,Tablets,46400,38050,2,2,8350
+2025-10-01,Nakuru,Phone order,Accessories,18000,8070,8,5,9930
+2025-10-01,Nakuru,Phone order,Audio,11070,8000,1,1,3070
+2025-10-01,Nakuru,Phone order,Phones,172800,138240,4,4,34560
+2025-10-01,Nakuru,Phone order,Smart Home,51760,36680,5,4,15080
+2025-11-01,Eldoret,In-store,Accessories,125595,59310,57,38,66285
+2025-11-01,Eldoret,In-store,Audio,187965,131050,30,25,56915
+2025-11-01,Eldoret,In-store,Laptops,370500,330000,6,6,40500
+2025-11-01,Eldoret,In-store,Phones,493200,412800,19,16,80400
+2025-11-01,Eldoret,In-store,Smart Home,164970,120820,19,14,44150
+2025-11-01,Eldoret,In-store,Tablets,150640,133500,5,5,17140
+2025-11-01,Eldoret,Online,Accessories,88735,42280,40,22,46455
+2025-11-01,Eldoret,Online,Audio,150195,106930,25,20,43265
+2025-11-01,Eldoret,Online,Laptops,284250,269280,4,4,14970
+2025-11-01,Eldoret,Online,Phones,425760,366720,19,17,59040
+2025-11-01,Eldoret,Online,Smart Home,141180,104720,17,13,36460
+2025-11-01,Eldoret,Online,Tablets,234340,197130,7,7,37210
+2025-11-01,Eldoret,Phone order,Accessories,14035,6790,15,8,7245
+2025-11-01,Eldoret,Phone order,Audio,59775,41760,14,12,18015
+2025-11-01,Eldoret,Phone order,Laptops,108000,95040,1,1,12960
+2025-11-01,Eldoret,Phone order,Phones,228600,192000,8,8,36600
+2025-11-01,Eldoret,Phone order,Smart Home,85600,59920,7,5,25680
+2025-11-01,Eldoret,Phone order,Tablets,104040,93160,4,4,10880
+2025-11-01,Kisumu,In-store,Accessories,111070,53850,65,41,57220
+2025-11-01,Kisumu,In-store,Audio,233010,158770,35,32,74240
+2025-11-01,Kisumu,In-store,Laptops,619350,551760,6,6,67590
+2025-11-01,Kisumu,In-store,Phones,806880,672000,30,26,134880
+2025-11-01,Kisumu,In-store,Smart Home,286590,209020,27,21,77570
+2025-11-01,Kisumu,In-store,Tablets,354400,307340,11,11,47060
+2025-11-01,Kisumu,Online,Accessories,62390,30070,36,23,32320
+2025-11-01,Kisumu,Online,Audio,60540,42300,11,10,18240
+2025-11-01,Kisumu,Online,Laptops,542400,514800,6,6,27600
+2025-11-01,Kisumu,Online,Phones,478560,414720,16,15,63840
+2025-11-01,Kisumu,Online,Smart Home,167510,120820,19,14,46690
+2025-11-01,Kisumu,Online,Tablets,106680,90860,5,5,15820
+2025-11-01,Kisumu,Phone order,Accessories,19945,9910,12,9,10035
+2025-11-01,Kisumu,Phone order,Audio,77535,51850,10,8,25685
+2025-11-01,Kisumu,Phone order,Phones,203760,174720,7,6,29040
+2025-11-01,Kisumu,Phone order,Smart Home,9400,6580,2,2,2820
+2025-11-01,Mombasa,In-store,Accessories,121635,58500,66,43,63135
+2025-11-01,Mombasa,In-store,Audio,267630,182940,40,37,84690
+2025-11-01,Mombasa,In-store,Laptops,443400,406560,7,7,36840
+2025-11-01,Mombasa,In-store,Phones,735600,616320,25,25,119280
+2025-11-01,Mombasa,In-store,Smart Home,350350,260960,37,32,89390
+2025-11-01,Mombasa,In-store,Tablets,375340,324400,11,11,50940
+2025-11-01,Mombasa,Online,Accessories,105335,48930,60,37,56405
+2025-11-01,Mombasa,Online,Audio,158565,106690,23,19,51875
+2025-11-01,Mombasa,Online,Laptops,909600,881760,12,12,27840
+2025-11-01,Mombasa,Online,Phones,289920,247680,9,8,42240
+2025-11-01,Mombasa,Online,Smart Home,175780,126980,14,12,48800
+2025-11-01,Mombasa,Online,Tablets,303940,258470,10,10,45470
+2025-11-01,Mombasa,Phone order,Accessories,22745,11170,12,10,11575
+2025-11-01,Mombasa,Phone order,Audio,2775,1960,2,2,815
+2025-11-01,Mombasa,Phone order,Laptops,174000,153120,2,2,20880
+2025-11-01,Mombasa,Phone order,Phones,338880,274560,11,10,64320
+2025-11-01,Mombasa,Phone order,Smart Home,122710,88900,14,11,33810
+2025-11-01,Mombasa,Phone order,Tablets,91840,84630,4,4,7210
+2025-11-01,Nairobi,In-store,Accessories,181015,86330,122,79,94685
+2025-11-01,Nairobi,In-store,Audio,468525,323710,71,62,144815
+2025-11-01,Nairobi,In-store,Laptops,1347750,1222320,15,15,125430
+2025-11-01,Nairobi,In-store,Phones,1222800,1054080,45,40,168720
+2025-11-01,Nairobi,In-store,Smart Home,542480,397040,61,53,145440
+2025-11-01,Nairobi,In-store,Tablets,906500,797050,28,28,109450
+2025-11-01,Nairobi,Online,Accessories,121035,58140,79,49,62895
+2025-11-01,Nairobi,Online,Audio,277485,189000,48,45,88485
+2025-11-01,Nairobi,Online,Laptops,643500,612480,8,8,31020
+2025-11-01,Nairobi,Online,Phones,1189800,990720,36,31,199080
+2025-11-01,Nairobi,Online,Smart Home,339680,252000,35,30,87680
+2025-11-01,Nairobi,Online,Tablets,290900,252230,9,9,38670
+2025-11-01,Nairobi,Phone order,Accessories,30000,14230,23,14,15770
+2025-11-01,Nairobi,Phone order,Audio,82200,56950,8,6,25250
+2025-11-01,Nairobi,Phone order,Laptops,142200,134640,2,2,7560
+2025-11-01,Nairobi,Phone order,Phones,607800,506880,20,17,100920
+2025-11-01,Nairobi,Phone order,Smart Home,154430,110040,15,11,44390
+2025-11-01,Nairobi,Phone order,Tablets,273200,231230,7,7,41970
+2025-11-01,Nakuru,In-store,Accessories,85070,39880,49,38,45190
+2025-11-01,Nakuru,In-store,Audio,173565,118200,24,21,55365
+2025-11-01,Nakuru,In-store,Laptops,591450,535920,7,7,55530
+2025-11-01,Nakuru,In-store,Phones,424200,376320,16,14,47880
+2025-11-01,Nakuru,In-store,Smart Home,199280,145320,25,20,53960
+2025-11-01,Nakuru,In-store,Tablets,394900,337520,9,9,57380
+2025-11-01,Nakuru,Online,Accessories,70555,33870,39,27,36685
+2025-11-01,Nakuru,Online,Audio,87000,60070,13,13,26930
+2025-11-01,Nakuru,Online,Laptops,224700,211200,3,3,13500
+2025-11-01,Nakuru,Online,Phones,694560,600960,25,22,93600
+2025-11-01,Nakuru,Online,Smart Home,179230,139860,19,15,39370
+2025-11-01,Nakuru,Online,Tablets,159940,139740,6,6,20200
+2025-11-01,Nakuru,Phone order,Accessories,6625,3000,5,3,3625
+2025-11-01,Nakuru,Phone order,Audio,16080,10730,2,2,5350
+2025-11-01,Nakuru,Phone order,Phones,105600,90240,3,3,15360
+2025-11-01,Nakuru,Phone order,Smart Home,38640,27720,3,2,10920
+2025-11-01,Nakuru,Phone order,Tablets,53640,48870,1,1,4770
+2025-12-01,Eldoret,In-store,Accessories,56430,26550,43,28,29880
+2025-12-01,Eldoret,In-store,Audio,231825,155050,33,29,76775
+2025-12-01,Eldoret,In-store,Laptops,261000,229680,3,3,31320
+2025-12-01,Eldoret,In-store,Phones,556800,455040,17,16,101760
+2025-12-01,Eldoret,In-store,Smart Home,258590,185220,27,23,73370
+2025-12-01,Eldoret,In-store,Tablets,222100,199420,6,6,22680
+2025-12-01,Eldoret,Online,Accessories,75640,35820,45,29,39820
+2025-12-01,Eldoret,Online,Audio,127080,84640,22,18,42440
+2025-12-01,Eldoret,Online,Laptops,132000,116160,2,2,15840
+2025-12-01,Eldoret,Online,Phones,541920,443520,19,19,98400
+2025-12-01,Eldoret,Online,Smart Home,183460,131180,16,12,52280
+2025-12-01,Eldoret,Online,Tablets,313200,256810,7,7,56390
+2025-12-01,Eldoret,Phone order,Accessories,18150,8510,10,6,9640
+2025-12-01,Eldoret,Phone order,Audio,11970,8190,3,3,3780
+2025-12-01,Eldoret,Phone order,Laptops,433650,398640,4,4,35010
+2025-12-01,Eldoret,Phone order,Phones,167160,136320,7,5,30840
+2025-12-01,Eldoret,Phone order,Smart Home,32800,22960,3,3,9840
+2025-12-01,Eldoret,Phone order,Tablets,54000,44280,3,3,9720
+2025-12-01,Kisumu,In-store,Accessories,166590,77200,88,58,89390
+2025-12-01,Kisumu,In-store,Audio,175260,117790,29,27,57470
+2025-12-01,Kisumu,In-store,Laptops,1648050,1507440,18,18,140610
+2025-12-01,Kisumu,In-store,Phones,911880,762240,33,30,149640
+2025-12-01,Kisumu,In-store,Smart Home,340830,244860,35,32,95970
+2025-12-01,Kisumu,In-store,Tablets,292240,246000,8,8,46240
+2025-12-01,Kisumu,Online,Accessories,52895,24780,35,23,28115
+2025-12-01,Kisumu,Online,Audio,140175,94430,23,17,45745
+2025-12-01,Kisumu,Online,Laptops,423750,398640,4,4,25110
+2025-12-01,Kisumu,Online,Phones,301800,255360,13,12,46440
+2025-12-01,Kisumu,Online,Smart Home,73740,54600,9,8,19140
+2025-12-01,Kisumu,Online,Tablets,179720,150550,5,5,29170
+2025-12-01,Kisumu,Phone order,Accessories,9000,4040,4,2,4960
+2025-12-01,Kisumu,Phone order,Audio,62520,40960,6,6,21560
+2025-12-01,Kisumu,Phone order,Laptops,233550,211200,3,3,22350
+2025-12-01,Kisumu,Phone order,Phones,80880,67200,3,3,13680
+2025-12-01,Kisumu,Phone order,Smart Home,50590,36400,6,5,14190
+2025-12-01,Kisumu,Phone order,Tablets,36860,31820,1,1,5040
+2025-12-01,Mombasa,In-store,Accessories,139015,63810,83,55,75205
+2025-12-01,Mombasa,In-store,Audio,172440,115290,30,28,57150
+2025-12-01,Mombasa,In-store,Laptops,963300,879120,11,11,84180
+2025-12-01,Mombasa,In-store,Phones,1245600,1031040,33,30,214560
+2025-12-01,Mombasa,In-store,Smart Home,279770,202020,35,31,77750
+2025-12-01,Mombasa,In-store,Tablets,425620,360150,14,14,65470
+2025-12-01,Mombasa,Online,Accessories,92590,42720,52,33,49870
+2025-12-01,Mombasa,Online,Audio,163875,110000,30,26,53875
+2025-12-01,Mombasa,Online,Laptops,367200,343200,4,4,24000
+2025-12-01,Mombasa,Online,Phones,525600,439680,21,20,85920
+2025-12-01,Mombasa,Online,Smart Home,167560,125300,20,19,42260
+2025-12-01,Mombasa,Online,Tablets,514880,439200,13,13,75680
+2025-12-01,Mombasa,Phone order,Accessories,7805,3540,6,5,4265
+2025-12-01,Mombasa,Phone order,Audio,40200,27680,5,4,12520
+2025-12-01,Mombasa,Phone order,Laptops,267900,248160,3,3,19740
+2025-12-01,Mombasa,Phone order,Phones,81600,65280,2,2,16320
+2025-12-01,Mombasa,Phone order,Smart Home,54910,38780,6,5,16130
+2025-12-01,Mombasa,Phone order,Tablets,46400,38050,2,2,8350
+2025-12-01,Nairobi,In-store,Accessories,241630,111170,126,80,130460
+2025-12-01,Nairobi,In-store,Audio,469695,318720,73,62,150975
+2025-12-01,Nairobi,In-store,Laptops,1391850,1259280,15,15,132570
+2025-12-01,Nairobi,In-store,Phones,1745160,1422720,57,51,322440
+2025-12-01,Nairobi,In-store,Smart Home,492100,357560,49,44,134540
+2025-12-01,Nairobi,In-store,Tablets,785660,678960,20,20,106700
+2025-12-01,Nairobi,Online,Accessories,152290,70960,84,60,81330
+2025-12-01,Nairobi,Online,Audio,291525,195820,55,48,95705
+2025-12-01,Nairobi,Online,Laptops,610350,557040,8,8,53310
+2025-12-01,Nairobi,Online,Phones,1168320,958080,39,37,210240
+2025-12-01,Nairobi,Online,Smart Home,280900,206220,37,30,74680
+2025-12-01,Nairobi,Online,Tablets,350960,298810,11,11,52150
+2025-12-01,Nairobi,Phone order,Accessories,62730,28840,39,26,33890
+2025-12-01,Nairobi,Phone order,Audio,81705,55580,12,11,26125
+2025-12-01,Nairobi,Phone order,Laptops,1006800,913440,10,10,93360
+2025-12-01,Nairobi,Phone order,Phones,354000,293760,9,9,60240
+2025-12-01,Nairobi,Phone order,Smart Home,178430,130060,20,14,48370
+2025-12-01,Nairobi,Phone order,Tablets,299820,248300,7,7,51520
+2025-12-01,Nakuru,In-store,Accessories,117915,54970,63,39,62945
+2025-12-01,Nakuru,In-store,Audio,245955,167530,35,31,78425
+2025-12-01,Nakuru,In-store,Laptops,845400,749760,11,11,95640
+2025-12-01,Nakuru,In-store,Phones,690240,587520,26,22,102720
+2025-12-01,Nakuru,In-store,Smart Home,164400,120260,21,16,44140
+2025-12-01,Nakuru,In-store,Tablets,282000,231250,7,7,50750
+2025-12-01,Nakuru,Online,Accessories,65305,30210,41,28,35095
+2025-12-01,Nakuru,Online,Audio,85845,56950,17,16,28895
+2025-12-01,Nakuru,Online,Laptops,508200,456720,5,5,51480
+2025-12-01,Nakuru,Online,Phones,351600,284160,12,12,67440
+2025-12-01,Nakuru,Online,Smart Home,202460,143500,23,17,58960
+2025-12-01,Nakuru,Online,Tablets,67200,55110,2,2,12090
+2025-12-01,Nakuru,Phone order,Accessories,15405,7080,12,7,8325
+2025-12-01,Nakuru,Phone order,Audio,37080,25940,5,5,11140
+2025-12-01,Nakuru,Phone order,Laptops,366300,343200,4,4,23100
+2025-12-01,Nakuru,Phone order,Phones,124200,101760,5,5,22440
+2025-12-01,Nakuru,Phone order,Smart Home,51500,39060,5,4,12440
+2025-12-01,Nakuru,Phone order,Tablets,59500,57400,1,1,2100
+2026-01-01,Eldoret,In-store,Accessories,96875,44210,40,24,52665
+2026-01-01,Eldoret,In-store,Audio,107325,70990,17,16,36335
+2026-01-01,Eldoret,In-store,Laptops,97200,95040,1,1,2160
+2026-01-01,Eldoret,In-store,Phones,518880,428160,15,11,90720
+2026-01-01,Eldoret,In-store,Smart Home,117750,84140,14,12,33610
+2026-01-01,Eldoret,In-store,Tablets,348020,297170,8,8,50850
+2026-01-01,Eldoret,Online,Accessories,25660,11590,21,15,14070
+2026-01-01,Eldoret,Online,Audio,99300,64540,14,12,34760
+2026-01-01,Eldoret,Online,Laptops,134400,134640,2,2,-240
+2026-01-01,Eldoret,Online,Phones,224280,182400,7,7,41880
+2026-01-01,Eldoret,Online,Smart Home,47280,34020,6,6,13260
+2026-01-01,Eldoret,Online,Tablets,70000,57400,1,1,12600
+2026-01-01,Eldoret,Phone order,Accessories,24725,11680,10,8,13045
+2026-01-01,Eldoret,Phone order,Audio,65325,44640,8,5,20685
+2026-01-01,Eldoret,Phone order,Laptops,333150,303600,3,3,29550
+2026-01-01,Eldoret,Phone order,Phones,194400,155520,5,4,38880
+2026-01-01,Eldoret,Phone order,Smart Home,38560,27440,4,3,11120
+2026-01-01,Eldoret,Phone order,Tablets,34200,29520,2,2,4680
+2026-01-01,Kisumu,In-store,Accessories,73100,34000,44,30,39100
+2026-01-01,Kisumu,In-store,Audio,126375,85450,21,20,40925
+2026-01-01,Kisumu,In-store,Laptops,230550,208560,2,2,21990
+2026-01-01,Kisumu,In-store,Phones,519960,428160,19,16,91800
+2026-01-01,Kisumu,In-store,Smart Home,155680,110600,13,10,45080
+2026-01-01,Kisumu,In-store,Tablets,106000,86920,3,3,19080
+2026-01-01,Kisumu,Online,Accessories,14375,6640,10,7,7735
+2026-01-01,Kisumu,Online,Audio,38355,26350,9,8,12005
+2026-01-01,Kisumu,Online,Laptops,275550,248160,3,3,27390
+2026-01-01,Kisumu,Online,Phones,457560,382080,15,15,75480
+2026-01-01,Kisumu,Online,Smart Home,131710,97860,16,11,33850
+2026-01-01,Kisumu,Online,Tablets,127500,112500,3,3,15000
+2026-01-01,Kisumu,Phone order,Accessories,11640,5380,10,5,6260
+2026-01-01,Kisumu,Phone order,Audio,74775,49130,9,9,25645
+2026-01-01,Kisumu,Phone order,Laptops,104400,97680,2,2,6720
+2026-01-01,Kisumu,Phone order,Phones,59880,49920,2,2,9960
+2026-01-01,Kisumu,Phone order,Smart Home,3000,2100,1,1,900
+2026-01-01,Kisumu,Phone order,Tablets,36000,29520,2,2,6480
+2026-01-01,Mombasa,In-store,Accessories,63565,29360,40,25,34205
+2026-01-01,Mombasa,In-store,Audio,188775,128140,27,25,60635
+2026-01-01,Mombasa,In-store,Laptops,662850,594000,8,8,68850
+2026-01-01,Mombasa,In-store,Phones,732480,608640,21,19,123840
+2026-01-01,Mombasa,In-store,Smart Home,224760,159600,25,20,65160
+2026-01-01,Mombasa,In-store,Tablets,176000,144320,4,4,31680
+2026-01-01,Mombasa,Online,Accessories,67185,30600,37,23,36585
+2026-01-01,Mombasa,Online,Audio,94020,63580,13,12,30440
+2026-01-01,Mombasa,Online,Laptops,633000,570240,6,6,62760
+2026-01-01,Mombasa,Online,Phones,459720,378240,13,12,81480
+2026-01-01,Mombasa,Online,Smart Home,158670,117180,15,13,41490
+2026-01-01,Mombasa,Online,Tablets,71060,61340,3,3,9720
+2026-01-01,Mombasa,Phone order,Accessories,17540,7880,10,6,9660
+2026-01-01,Mombasa,Phone order,Audio,10620,7220,2,2,3400
+2026-01-01,Mombasa,Phone order,Laptops,195000,171600,2,2,23400
+2026-01-01,Mombasa,Phone order,Phones,60000,48000,1,1,12000
+2026-01-01,Mombasa,Phone order,Smart Home,25740,18480,2,2,7260
+2026-01-01,Nairobi,In-store,Accessories,143220,67920,76,52,75300
+2026-01-01,Nairobi,In-store,Audio,221820,147860,40,34,73960
+2026-01-01,Nairobi,In-store,Laptops,1051500,953040,11,11,98460
+2026-01-01,Nairobi,In-store,Phones,710880,585600,25,25,125280
+2026-01-01,Nairobi,In-store,Smart Home,220350,157500,24,20,62850
+2026-01-01,Nairobi,In-store,Tablets,375660,320460,9,9,55200
+2026-01-01,Nairobi,Online,Accessories,66345,30780,35,24,35565
+2026-01-01,Nairobi,Online,Audio,203505,136320,30,27,67185
+2026-01-01,Nairobi,Online,Laptops,612000,538560,8,8,73440
+2026-01-01,Nairobi,Online,Phones,442800,362880,21,19,79920
+2026-01-01,Nairobi,Online,Smart Home,81030,57960,14,12,23070
+2026-01-01,Nairobi,Online,Tablets,300700,254530,8,8,46170
+2026-01-01,Nairobi,Phone order,Accessories,48495,22090,20,12,26405
+2026-01-01,Nairobi,Phone order,Audio,126540,84080,16,14,42460
+2026-01-01,Nairobi,Phone order,Laptops,170700,153120,2,2,17580
+2026-01-01,Nairobi,Phone order,Phones,327480,266880,11,11,60600
+2026-01-01,Nairobi,Phone order,Smart Home,14700,10500,5,4,4200
+2026-01-01,Nairobi,Phone order,Tablets,36860,31820,1,1,5040
+2026-01-01,Nakuru,In-store,Accessories,36970,17010,24,17,19960
+2026-01-01,Nakuru,In-store,Audio,184785,123860,28,22,60925
+2026-01-01,Nakuru,In-store,Laptops,174000,153120,2,2,20880
+2026-01-01,Nakuru,In-store,Phones,635880,526080,22,22,109800
+2026-01-01,Nakuru,In-store,Smart Home,115190,82600,11,10,32590
+2026-01-01,Nakuru,In-store,Tablets,161000,133500,5,5,27500
+2026-01-01,Nakuru,Online,Accessories,37460,17390,23,15,20070
+2026-01-01,Nakuru,Online,Audio,37185,25150,6,6,12035
+2026-01-01,Nakuru,Online,Laptops,477450,438240,5,5,39210
+2026-01-01,Nakuru,Online,Phones,247560,199680,8,7,47880
+2026-01-01,Nakuru,Online,Smart Home,73080,52500,8,7,20580
+2026-01-01,Nakuru,Online,Tablets,111240,95450,3,3,15790
+2026-01-01,Nakuru,Phone order,Accessories,2400,1080,2,1,1320
+2026-01-01,Nakuru,Phone order,Phones,11400,9600,1,1,1800
+2026-01-01,Nakuru,Phone order,Smart Home,20110,15820,3,3,4290
+2026-02-01,Eldoret,In-store,Accessories,58225,27060,34,22,31165
+2026-02-01,Eldoret,In-store,Audio,103530,71760,16,13,31770
+2026-02-01,Eldoret,In-store,Laptops,424350,380160,4,4,44190
+2026-02-01,Eldoret,In-store,Phones,389640,322560,12,10,67080
+2026-02-01,Eldoret,In-store,Smart Home,139980,100240,16,15,39740
+2026-02-01,Eldoret,In-store,Tablets,119080,101680,4,4,17400
+2026-02-01,Eldoret,Online,Accessories,22450,10370,17,10,12080
+2026-02-01,Eldoret,Online,Audio,74760,50350,12,9,24410
+2026-02-01,Eldoret,Online,Laptops,186300,171600,2,2,14700
+2026-02-01,Eldoret,Online,Phones,158160,128640,7,7,29520
+2026-02-01,Eldoret,Online,Smart Home,100880,71540,8,8,29340
+2026-02-01,Eldoret,Online,Tablets,110200,95450,3,3,14750
+2026-02-01,Eldoret,Phone order,Accessories,7730,3720,4,2,4010
+2026-02-01,Eldoret,Phone order,Audio,13320,8970,2,2,4350
+2026-02-01,Eldoret,Phone order,Phones,40800,32640,1,1,8160
+2026-02-01,Eldoret,Phone order,Smart Home,22600,15820,3,2,6780
+2026-02-01,Kisumu,In-store,Accessories,71625,32990,35,27,38635
+2026-02-01,Kisumu,In-store,Audio,113370,74520,17,12,38850
+2026-02-01,Kisumu,In-store,Laptops,795600,726000,9,9,69600
+2026-02-01,Kisumu,In-store,Phones,258600,207360,8,8,51240
+2026-02-01,Kisumu,In-store,Smart Home,122620,86520,14,12,36100
+2026-02-01,Kisumu,In-store,Tablets,329080,273870,7,7,55210
+2026-02-01,Kisumu,Online,Accessories,23300,10980,14,11,12320
+2026-02-01,Kisumu,Online,Audio,27180,18920,5,5,8260
+2026-02-01,Kisumu,Online,Laptops,168150,155760,3,3,12390
+2026-02-01,Kisumu,Online,Phones,298080,243840,7,5,54240
+2026-02-01,Kisumu,Online,Smart Home,115260,84140,14,12,31120
+2026-02-01,Kisumu,Online,Tablets,183600,150550,5,5,33050
+2026-02-01,Kisumu,Phone order,Accessories,2375,1070,2,2,1305
+2026-02-01,Kisumu,Phone order,Audio,22005,14640,6,5,7365
+2026-02-01,Kisumu,Phone order,Phones,45360,40320,1,1,5040
+2026-02-01,Kisumu,Phone order,Smart Home,34290,24780,5,4,9510
+2026-02-01,Kisumu,Phone order,Tablets,135260,112510,3,3,22750
+2026-02-01,Mombasa,In-store,Accessories,71925,33380,44,27,38545
+2026-02-01,Mombasa,In-store,Audio,76560,51280,13,13,25280
+2026-02-01,Mombasa,In-store,Laptops,884400,821040,10,10,63360
+2026-02-01,Mombasa,In-store,Phones,420720,349440,14,13,71280
+2026-02-01,Mombasa,In-store,Smart Home,113550,82740,19,14,30810
+2026-02-01,Mombasa,In-store,Tablets,252720,211900,8,8,40820
+2026-02-01,Mombasa,Online,Accessories,55590,25720,29,17,29870
+2026-02-01,Mombasa,Online,Audio,86115,58320,13,11,27795
+2026-02-01,Mombasa,Online,Phones,219840,182400,7,7,37440
+2026-02-01,Mombasa,Online,Smart Home,121100,86800,13,9,34300
+2026-02-01,Mombasa,Online,Tablets,126800,103980,3,3,22820
+2026-02-01,Mombasa,Phone order,Accessories,38650,17760,19,12,20890
+2026-02-01,Mombasa,Phone order,Audio,47100,30630,8,5,16470
+2026-02-01,Mombasa,Phone order,Laptops,324000,285120,3,3,38880
+2026-02-01,Mombasa,Phone order,Phones,237600,190080,7,7,47520
+2026-02-01,Mombasa,Phone order,Smart Home,74010,53060,6,5,20950
+2026-02-01,Nairobi,In-store,Accessories,131325,60800,71,49,70525
+2026-02-01,Nairobi,In-store,Audio,359400,239520,53,45,119880
+2026-02-01,Nairobi,In-store,Laptops,987450,884400,13,13,103050
+2026-02-01,Nairobi,In-store,Phones,596520,483840,20,17,112680
+2026-02-01,Nairobi,In-store,Smart Home,217240,157780,23,21,59460
+2026-02-01,Nairobi,In-store,Tablets,620400,526110,16,16,94290
+2026-02-01,Nairobi,Online,Accessories,84815,38880,46,31,45935
+2026-02-01,Nairobi,Online,Audio,163185,108830,27,25,54355
+2026-02-01,Nairobi,Online,Laptops,519000,456720,5,5,62280
+2026-02-01,Nairobi,Online,Phones,536520,443520,19,18,93000
+2026-02-01,Nairobi,Online,Smart Home,225380,162820,22,20,62560
+2026-02-01,Nairobi,Online,Tablets,219560,182360,6,6,37200
+2026-02-01,Nairobi,Phone order,Accessories,39015,17850,18,11,21165
+2026-02-01,Nairobi,Phone order,Audio,86190,57340,12,10,28850
+2026-02-01,Nairobi,Phone order,Phones,196080,159360,7,6,36720
+2026-02-01,Nairobi,Phone order,Smart Home,44770,31920,5,4,12850
+2026-02-01,Nairobi,Phone order,Tablets,93480,80680,2,2,12800
+2026-02-01,Nakuru,In-store,Accessories,49090,22690,27,19,26400
+2026-02-01,Nakuru,In-store,Audio,89325,59510,16,15,29815
+2026-02-01,Nakuru,In-store,Laptops,341550,306240,4,4,35310
+2026-02-01,Nakuru,In-store,Phones,169440,140160,5,5,29280
+2026-02-01,Nakuru,In-store,Smart Home,219950,156800,18,14,63150
+2026-02-01,Nakuru,In-store,Tablets,344800,297180,8,8,47620
+2026-02-01,Nakuru,Online,Accessories,35980,16320,21,14,19660
+2026-02-01,Nakuru,Online,Audio,5700,3710,2,2,1990
+2026-02-01,Nakuru,Online,Laptops,174000,153120,2,2,20880
+2026-02-01,Nakuru,Online,Phones,267120,222720,8,8,44400
+2026-02-01,Nakuru,Online,Smart Home,93940,66220,10,8,27720
+2026-02-01,Nakuru,Online,Tablets,49200,40340,1,1,8860
+2026-02-01,Nakuru,Phone order,Accessories,13570,6160,5,4,7410
+2026-02-01,Nakuru,Phone order,Audio,29550,19700,4,4,9850
+2026-02-01,Nakuru,Phone order,Phones,79320,67200,3,3,12120
+2026-02-01,Nakuru,Phone order,Smart Home,21940,15820,3,3,6120
+2026-02-01,Nakuru,Phone order,Tablets,18000,14760,1,1,3240
+2026-03-01,Eldoret,In-store,Accessories,52885,24290,34,21,28595
+2026-03-01,Eldoret,In-store,Audio,48525,31610,9,9,16915
+2026-03-01,Eldoret,In-store,Laptops,303000,266640,3,3,36360
+2026-03-01,Eldoret,In-store,Phones,421200,349440,14,12,71760
+2026-03-01,Eldoret,In-store,Smart Home,111610,79380,14,12,32230
+2026-03-01,Eldoret,In-store,Tablets,255580,216470,6,6,39110
+2026-03-01,Eldoret,Online,Accessories,46465,21500,23,16,24965
+2026-03-01,Eldoret,Online,Audio,107370,71430,21,16,35940
+2026-03-01,Eldoret,Online,Laptops,567000,498960,7,7,68040
+2026-03-01,Eldoret,Online,Phones,610560,493440,17,14,117120
+2026-03-01,Eldoret,Online,Smart Home,194720,141120,23,17,53600
+2026-03-01,Eldoret,Online,Tablets,205940,173840,6,6,32100
+2026-03-01,Eldoret,Phone order,Accessories,18820,8710,8,7,10110
+2026-03-01,Eldoret,Phone order,Audio,14115,9940,3,2,4175
+2026-03-01,Eldoret,Phone order,Laptops,85500,79200,2,2,6300
+2026-03-01,Eldoret,Phone order,Smart Home,58140,43260,7,7,14880
+2026-03-01,Kisumu,In-store,Accessories,95365,44740,51,34,50625
+2026-03-01,Kisumu,In-store,Audio,132540,89500,18,16,43040
+2026-03-01,Kisumu,In-store,Laptops,503700,459360,6,6,44340
+2026-03-01,Kisumu,In-store,Phones,502680,422400,20,17,80280
+2026-03-01,Kisumu,In-store,Smart Home,232080,166460,26,21,65620
+2026-03-01,Kisumu,In-store,Tablets,222020,192550,9,9,29470
+2026-03-01,Kisumu,Online,Accessories,67205,31100,35,24,36105
+2026-03-01,Kisumu,Online,Audio,149790,103760,20,15,46030
+2026-03-01,Kisumu,Online,Laptops,66000,58080,1,1,7920
+2026-03-01,Kisumu,Online,Phones,410760,334080,14,14,76680
+2026-03-01,Kisumu,Online,Smart Home,229380,166460,26,20,62920
+2026-03-01,Kisumu,Online,Tablets,101780,84630,4,4,17150
+2026-03-01,Kisumu,Phone order,Accessories,14420,6540,11,8,7880
+2026-03-01,Kisumu,Phone order,Audio,32850,21460,4,4,11390
+2026-03-01,Kisumu,Phone order,Laptops,153000,134640,2,2,18360
+2026-03-01,Kisumu,Phone order,Phones,357840,295680,10,10,62160
+2026-03-01,Kisumu,Phone order,Smart Home,95400,66780,8,5,28620
+2026-03-01,Kisumu,Phone order,Tablets,126800,103970,3,3,22830
+2026-03-01,Mombasa,In-store,Accessories,102830,47220,48,33,55610
+2026-03-01,Mombasa,In-store,Audio,139155,91850,24,24,47305
+2026-03-01,Mombasa,In-store,Laptops,444000,401280,5,5,42720
+2026-03-01,Mombasa,In-store,Phones,792720,654720,25,24,138000
+2026-03-01,Mombasa,In-store,Smart Home,198760,141400,22,19,57360
+2026-03-01,Mombasa,In-store,Tablets,90480,76100,4,4,14380
+2026-03-01,Mombasa,Online,Accessories,64845,30070,36,24,34775
+2026-03-01,Mombasa,Online,Audio,167355,111570,28,22,55785
+2026-03-01,Mombasa,Online,Laptops,611100,549120,5,5,61980
+2026-03-01,Mombasa,Online,Phones,373440,309120,13,12,64320
+2026-03-01,Mombasa,Online,Smart Home,239340,170520,20,17,68820
+2026-03-01,Mombasa,Online,Tablets,315900,267650,6,6,48250
+2026-03-01,Mombasa,Phone order,Accessories,6370,2910,6,4,3460
+2026-03-01,Mombasa,Phone order,Audio,38400,24960,4,3,13440
+2026-03-01,Mombasa,Phone order,Laptops,45000,39600,1,1,5400
+2026-03-01,Mombasa,Phone order,Phones,266880,220800,7,6,46080
+2026-03-01,Mombasa,Phone order,Smart Home,66350,50960,5,4,15390
+2026-03-01,Mombasa,Phone order,Tablets,113560,95450,3,3,18110
+2026-03-01,Nairobi,In-store,Accessories,103840,47440,69,50,56400
+2026-03-01,Nairobi,In-store,Audio,369675,249850,51,44,119825
+2026-03-01,Nairobi,In-store,Laptops,566100,517440,7,7,48660
+2026-03-01,Nairobi,In-store,Phones,1212120,1000320,41,36,211800
+2026-03-01,Nairobi,In-store,Smart Home,409660,294700,44,40,114960
+2026-03-01,Nairobi,In-store,Tablets,614480,513660,14,14,100820
+2026-03-01,Nairobi,Online,Accessories,105250,48870,64,46,56380
+2026-03-01,Nairobi,Online,Audio,216735,141960,25,22,74775
+2026-03-01,Nairobi,Online,Laptops,595050,533280,6,6,61770
+2026-03-01,Nairobi,Online,Phones,968880,806400,36,34,162480
+2026-03-01,Nairobi,Online,Smart Home,229760,163520,28,24,66240
+2026-03-01,Nairobi,Online,Tablets,401780,330630,12,12,71150
+2026-03-01,Nairobi,Phone order,Accessories,22875,10370,17,12,12505
+2026-03-01,Nairobi,Phone order,Audio,68055,45460,7,7,22595
+2026-03-01,Nairobi,Phone order,Laptops,258000,227040,2,2,30960
+2026-03-01,Nairobi,Phone order,Phones,249720,207360,8,7,42360
+2026-03-01,Nairobi,Phone order,Smart Home,113100,84420,13,10,28680
+2026-03-01,Nairobi,Phone order,Tablets,137200,112500,3,3,24700
+2026-03-01,Nakuru,In-store,Accessories,49580,23280,24,19,26300
+2026-03-01,Nakuru,In-store,Audio,88350,58510,15,14,29840
+2026-03-01,Nakuru,In-store,Laptops,411000,361680,4,4,49320
+2026-03-01,Nakuru,In-store,Phones,268200,218880,10,8,49320
+2026-03-01,Nakuru,In-store,Smart Home,256440,184940,28,20,71500
+2026-03-01,Nakuru,In-store,Tablets,371780,309650,10,10,62130
+2026-03-01,Nakuru,Online,Accessories,58030,26530,33,22,31500
+2026-03-01,Nakuru,Online,Audio,65850,45840,11,8,20010
+2026-03-01,Nakuru,Online,Laptops,249000,229680,3,3,19320
+2026-03-01,Nakuru,Online,Phones,315600,264960,10,10,50640
+2026-03-01,Nakuru,Online,Smart Home,91840,65660,12,11,26180
+2026-03-01,Nakuru,Online,Tablets,74800,61340,3,3,13460
+2026-03-01,Nakuru,Phone order,Accessories,3680,1710,2,2,1970
+2026-03-01,Nakuru,Phone order,Phones,12000,9600,1,1,2400
+2026-03-01,Nakuru,Phone order,Smart Home,8820,6860,1,1,1960
+2026-03-01,Nakuru,Phone order,Tablets,18000,14760,1,1,3240
+2026-04-01,Eldoret,In-store,Accessories,49090,22740,30,20,26350
+2026-04-01,Eldoret,In-store,Audio,177675,119970,24,20,57705
+2026-04-01,Eldoret,In-store,Laptops,339300,306240,4,4,33060
+2026-04-01,Eldoret,In-store,Phones,473280,399360,16,15,73920
+2026-04-01,Eldoret,In-store,Smart Home,153930,109200,18,15,44730
+2026-04-01,Eldoret,In-store,Tablets,256240,216470,6,6,39770
+2026-04-01,Eldoret,Online,Accessories,65285,30260,37,22,35025
+2026-04-01,Eldoret,Online,Audio,78600,51110,11,9,27490
+2026-04-01,Eldoret,Online,Laptops,299400,269280,4,4,30120
+2026-04-01,Eldoret,Online,Phones,260280,213120,7,6,47160
+2026-04-01,Eldoret,Online,Smart Home,153810,108220,13,10,45590
+2026-04-01,Eldoret,Online,Tablets,149380,127260,4,4,22120
+2026-04-01,Eldoret,Phone order,Accessories,10560,5020,7,5,5540
+2026-04-01,Eldoret,Phone order,Audio,3570,2730,1,1,840
+2026-04-01,Eldoret,Phone order,Laptops,45000,39600,1,1,5400
+2026-04-01,Eldoret,Phone order,Phones,60600,49920,2,2,10680
+2026-04-01,Eldoret,Phone order,Smart Home,61640,43820,5,5,17820
+2026-04-01,Kisumu,In-store,Accessories,45790,21300,25,17,24490
+2026-04-01,Kisumu,In-store,Audio,119055,79740,17,17,39315
+2026-04-01,Kisumu,In-store,Laptops,523800,475200,5,5,48600
+2026-04-01,Kisumu,In-store,Phones,416040,337920,16,12,78120
+2026-04-01,Kisumu,In-store,Smart Home,311480,221480,25,24,90000
+2026-04-01,Kisumu,In-store,Tablets,197040,171550,7,7,25490
+2026-04-01,Kisumu,Online,Accessories,38275,17420,23,17,20855
+2026-04-01,Kisumu,Online,Audio,76020,50510,14,11,25510
+2026-04-01,Kisumu,Online,Laptops,761100,681120,6,6,79980
+2026-04-01,Kisumu,Online,Phones,324360,261120,8,6,63240
+2026-04-01,Kisumu,Online,Smart Home,102290,74620,14,9,27670
+2026-04-01,Kisumu,Online,Tablets,283400,237470,8,8,45930
+2026-04-01,Kisumu,Phone order,Accessories,23445,11270,11,7,12175
+2026-04-01,Kisumu,Phone order,Audio,23715,15610,7,6,8105
+2026-04-01,Kisumu,Phone order,Laptops,129000,113520,1,1,15480
+2026-04-01,Kisumu,Phone order,Phones,129960,105600,3,3,24360
+2026-04-01,Kisumu,Phone order,Smart Home,92580,65940,11,9,26640
+2026-04-01,Kisumu,Phone order,Tablets,91720,78400,3,3,13320
+2026-04-01,Mombasa,In-store,Accessories,103980,47380,49,36,56600
+2026-04-01,Mombasa,In-store,Audio,232530,157560,41,35,74970
+2026-04-01,Mombasa,In-store,Laptops,801150,726000,9,9,75150
+2026-04-01,Mombasa,In-store,Phones,591000,483840,16,15,107160
+2026-04-01,Mombasa,In-store,Smart Home,158140,115080,14,13,43060
+2026-04-01,Mombasa,In-store,Tablets,191300,159080,5,5,32220
+2026-04-01,Mombasa,Online,Accessories,87005,39690,44,27,47315
+2026-04-01,Mombasa,Online,Audio,78015,51490,15,12,26525
+2026-04-01,Mombasa,Online,Laptops,687300,612480,8,8,74820
+2026-04-01,Mombasa,Online,Phones,409680,337920,16,15,71760
+2026-04-01,Mombasa,Online,Smart Home,133680,94500,11,11,39180
+2026-04-01,Mombasa,Online,Tablets,418560,358500,11,11,60060
+2026-04-01,Mombasa,Phone order,Accessories,14300,6600,7,6,7700
+2026-04-01,Mombasa,Phone order,Audio,29640,21450,4,4,8190
+2026-04-01,Mombasa,Phone order,Laptops,108000,95040,1,1,12960
+2026-04-01,Mombasa,Phone order,Phones,90960,82560,3,2,8400
+2026-04-01,Mombasa,Phone order,Smart Home,95180,68880,9,8,26300
+2026-04-01,Nairobi,In-store,Accessories,197545,91590,93,58,105955
+2026-04-01,Nairobi,In-store,Audio,399600,265810,62,54,133790
+2026-04-01,Nairobi,In-store,Laptops,916650,844800,12,12,71850
+2026-04-01,Nairobi,In-store,Phones,829200,679680,30,28,149520
+2026-04-01,Nairobi,In-store,Smart Home,493000,355880,55,43,137120
+2026-04-01,Nairobi,In-store,Tablets,647220,545480,15,15,101740
+2026-04-01,Nairobi,Online,Accessories,101725,47840,55,36,53885
+2026-04-01,Nairobi,Online,Audio,218700,145100,30,27,73600
+2026-04-01,Nairobi,Online,Laptops,918900,821040,10,10,97860
+2026-04-01,Nairobi,Online,Phones,920880,764160,38,34,156720
+2026-04-01,Nairobi,Online,Smart Home,321090,229180,40,34,91910
+2026-04-01,Nairobi,Online,Tablets,346880,286350,9,9,60530
+2026-04-01,Nairobi,Phone order,Accessories,41590,19020,19,13,22570
+2026-04-01,Nairobi,Phone order,Audio,144645,95350,15,12,49295
+2026-04-01,Nairobi,Phone order,Laptops,187500,171600,2,2,15900
+2026-04-01,Nairobi,Phone order,Phones,259920,213120,11,9,46800
+2026-04-01,Nairobi,Phone order,Smart Home,40390,29540,5,5,10850
+2026-04-01,Nairobi,Phone order,Tablets,81840,69870,3,3,11970
+2026-04-01,Nakuru,In-store,Accessories,62770,28950,34,24,33820
+2026-04-01,Nakuru,In-store,Audio,171720,116410,24,21,55310
+2026-04-01,Nakuru,In-store,Laptops,428100,385440,6,6,42660
+2026-04-01,Nakuru,In-store,Phones,345000,280320,10,10,64680
+2026-04-01,Nakuru,In-store,Smart Home,149240,108080,22,19,41160
+2026-04-01,Nakuru,In-store,Tablets,123420,110210,4,4,13210
+2026-04-01,Nakuru,Online,Accessories,52615,23680,30,20,28935
+2026-04-01,Nakuru,Online,Audio,81600,53270,15,12,28330
+2026-04-01,Nakuru,Online,Laptops,208200,192720,3,3,15480
+2026-04-01,Nakuru,Online,Phones,138600,111360,6,5,27240
+2026-04-01,Nakuru,Online,Smart Home,71850,50400,7,6,21450
+2026-04-01,Nakuru,Online,Tablets,144800,118740,4,4,26060
+2026-04-01,Nakuru,Phone order,Accessories,13380,6500,8,5,6880
+2026-04-01,Nakuru,Phone order,Audio,35520,24960,4,3,10560
+2026-04-01,Nakuru,Phone order,Laptops,128700,116160,2,2,12540
+2026-04-01,Nakuru,Phone order,Phones,72840,59520,3,3,13320
+2026-04-01,Nakuru,Phone order,Smart Home,39340,30100,3,3,9240
+2026-04-01,Nakuru,Phone order,Tablets,49200,40340,1,1,8860
+2026-05-01,Eldoret,In-store,Accessories,64710,30070,39,27,34640
+2026-05-01,Eldoret,In-store,Audio,141615,93980,19,16,47635
+2026-05-01,Eldoret,In-store,Laptops,149250,137280,3,3,11970
+2026-05-01,Eldoret,In-store,Phones,285480,240000,9,9,45480
+2026-05-01,Eldoret,In-store,Smart Home,192310,137480,19,17,54830
+2026-05-01,Eldoret,In-store,Tablets,189260,156800,6,6,32460
+2026-05-01,Eldoret,Online,Accessories,34720,15760,17,15,18960
+2026-05-01,Eldoret,Online,Audio,102810,69840,14,12,32970
+2026-05-01,Eldoret,Online,Laptops,174000,153120,2,2,20880
+2026-05-01,Eldoret,Online,Phones,215040,174720,7,6,40320
+2026-05-01,Eldoret,Online,Smart Home,137690,97860,16,10,39830
+2026-05-01,Eldoret,Online,Tablets,124340,103970,3,3,20370
+2026-05-01,Eldoret,Phone order,Accessories,18320,8620,9,9,9700
+2026-05-01,Eldoret,Phone order,Audio,5625,3710,2,2,1915
+2026-05-01,Eldoret,Phone order,Laptops,195000,171600,2,2,23400
+2026-05-01,Eldoret,Phone order,Phones,96000,76800,4,4,19200
+2026-05-01,Eldoret,Phone order,Smart Home,35800,25060,4,3,10740
+2026-05-01,Kisumu,In-store,Accessories,67700,31230,40,26,36470
+2026-05-01,Kisumu,In-store,Audio,163230,108420,23,21,54810
+2026-05-01,Kisumu,In-store,Laptops,710700,628320,7,7,82380
+2026-05-01,Kisumu,In-store,Phones,538080,453120,20,19,84960
+2026-05-01,Kisumu,In-store,Smart Home,352930,251300,29,22,101630
+2026-05-01,Kisumu,In-store,Tablets,77600,63630,2,2,13970
+2026-05-01,Kisumu,Online,Accessories,51570,24270,27,16,27300
+2026-05-01,Kisumu,Online,Audio,75165,51280,13,10,23885
+2026-05-01,Kisumu,Online,Laptops,575550,512160,5,5,63390
+2026-05-01,Kisumu,Online,Phones,481320,408960,13,11,72360
+2026-05-01,Kisumu,Online,Smart Home,162170,114520,16,13,47650
+2026-05-01,Kisumu,Online,Tablets,49200,40340,1,1,8860
+2026-05-01,Kisumu,Phone order,Accessories,14540,6530,11,10,8010
+2026-05-01,Kisumu,Phone order,Audio,31545,21460,4,4,10085
+2026-05-01,Kisumu,Phone order,Phones,69480,57600,2,2,11880
+2026-05-01,Kisumu,Phone order,Smart Home,3000,2100,1,1,900
+2026-05-01,Kisumu,Phone order,Tablets,46740,40340,1,1,6400
+2026-05-01,Mombasa,In-store,Accessories,128010,60320,70,47,67690
+2026-05-01,Mombasa,In-store,Audio,148755,98640,22,20,50115
+2026-05-01,Mombasa,In-store,Laptops,920700,860640,11,11,60060
+2026-05-01,Mombasa,In-store,Phones,599400,491520,20,20,107880
+2026-05-01,Mombasa,In-store,Smart Home,362650,258300,38,32,104350
+2026-05-01,Mombasa,In-store,Tablets,575580,500550,16,16,75030
+2026-05-01,Mombasa,Online,Accessories,86760,40160,46,31,46600
+2026-05-01,Mombasa,Online,Audio,125100,83470,19,17,41630
+2026-05-01,Mombasa,Online,Laptops,655650,591360,7,7,64290
+2026-05-01,Mombasa,Online,Phones,408000,336000,11,8,72000
+2026-05-01,Mombasa,Online,Smart Home,216780,155120,24,21,61660
+2026-05-01,Mombasa,Online,Tablets,70020,61340,3,3,8680
+2026-05-01,Mombasa,Phone order,Accessories,20200,9270,12,11,10930
+2026-05-01,Mombasa,Phone order,Audio,52470,35890,8,7,16580
+2026-05-01,Mombasa,Phone order,Laptops,66000,58080,1,1,7920
+2026-05-01,Mombasa,Phone order,Phones,203880,168960,8,8,34920
+2026-05-01,Mombasa,Phone order,Smart Home,101780,73080,11,9,28700
+2026-05-01,Mombasa,Phone order,Tablets,122920,103980,3,3,18940
+2026-05-01,Nairobi,In-store,Accessories,159755,74020,92,64,85735
+2026-05-01,Nairobi,In-store,Audio,297075,198210,43,36,98865
+2026-05-01,Nairobi,In-store,Laptops,1283400,1185360,15,15,98040
+2026-05-01,Nairobi,In-store,Phones,1708440,1392000,49,44,316440
+2026-05-01,Nairobi,In-store,Smart Home,300420,213920,35,32,86500
+2026-05-01,Nairobi,In-store,Tablets,512980,428370,14,14,84610
+2026-05-01,Nairobi,Online,Accessories,120840,55790,64,37,65050
+2026-05-01,Nairobi,Online,Audio,251625,170270,45,40,81355
+2026-05-01,Nairobi,Online,Laptops,583950,522720,9,9,61230
+2026-05-01,Nairobi,Online,Phones,875160,721920,32,27,153240
+2026-05-01,Nairobi,Online,Smart Home,348900,250180,33,27,98720
+2026-05-01,Nairobi,Online,Tablets,659320,561860,19,19,97460
+2026-05-01,Nairobi,Phone order,Accessories,53585,24210,28,17,29375
+2026-05-01,Nairobi,Phone order,Audio,129045,85800,16,15,43245
+2026-05-01,Nairobi,Phone order,Laptops,170250,155760,3,3,14490
+2026-05-01,Nairobi,Phone order,Phones,139800,124800,5,5,15000
+2026-05-01,Nairobi,Phone order,Smart Home,129750,91840,12,11,37910
+2026-05-01,Nairobi,Phone order,Tablets,160340,133500,5,5,26840
+2026-05-01,Nakuru,In-store,Accessories,52960,24110,32,25,28850
+2026-05-01,Nakuru,In-store,Audio,119490,79960,19,17,39530
+2026-05-01,Nakuru,In-store,Phones,184200,147840,9,8,36360
+2026-05-01,Nakuru,In-store,Smart Home,203670,145460,16,14,58210
+2026-05-01,Nakuru,In-store,Tablets,59600,48870,1,1,10730
+2026-05-01,Nakuru,Online,Accessories,51020,23740,26,17,27280
+2026-05-01,Nakuru,Online,Audio,83700,55780,14,12,27920
+2026-05-01,Nakuru,Online,Laptops,213600,192720,3,3,20880
+2026-05-01,Nakuru,Online,Phones,553560,455040,17,15,98520
+2026-05-01,Nakuru,Online,Smart Home,140670,101360,12,9,39310
+2026-05-01,Nakuru,Online,Tablets,96980,80690,2,2,16290
+2026-05-01,Nakuru,Phone order,Accessories,20580,9450,10,6,11130
+2026-05-01,Nakuru,Phone order,Audio,22710,15200,3,3,7510
+2026-05-01,Nakuru,Phone order,Laptops,56100,58080,1,1,-1980
+2026-05-01,Nakuru,Phone order,Phones,112800,90240,3,3,22560
+2026-05-01,Nakuru,Phone order,Smart Home,28280,20020,5,5,8260
+2026-05-01,Nakuru,Phone order,Tablets,38800,31820,1,1,6980
+2026-06-01,Eldoret,In-store,Accessories,88765,40870,45,29,47895
+2026-06-01,Eldoret,In-store,Audio,130245,86190,20,19,44055
+2026-06-01,Eldoret,In-store,Laptops,414000,364320,5,5,49680
+2026-06-01,Eldoret,In-store,Phones,367920,314880,12,11,53040
+2026-06-01,Eldoret,In-store,Smart Home,239880,168840,26,20,71040
+2026-06-01,Eldoret,In-store,Tablets,215160,182370,6,6,32790
+2026-06-01,Eldoret,Online,Accessories,16705,7760,18,12,8945
+2026-06-01,Eldoret,Online,Audio,168345,112890,24,22,55455
+2026-06-01,Eldoret,Online,Laptops,247950,229680,3,3,18270
+2026-06-01,Eldoret,Online,Phones,214320,188160,6,6,26160
+2026-06-01,Eldoret,Online,Smart Home,167050,118160,20,15,48890
+2026-06-01,Eldoret,Online,Tablets,269280,222710,7,7,46570
+2026-06-01,Eldoret,Phone order,Accessories,18010,8180,7,5,9830
+2026-06-01,Eldoret,Phone order,Audio,28455,18720,3,3,9735
+2026-06-01,Eldoret,Phone order,Phones,11400,9600,1,1,1800
+2026-06-01,Eldoret,Phone order,Smart Home,48700,34300,5,3,14400
+2026-06-01,Eldoret,Phone order,Tablets,67200,55100,2,2,12100
+2026-06-01,Kisumu,In-store,Accessories,91060,41990,50,34,49070
+2026-06-01,Kisumu,In-store,Audio,217725,144520,33,26,73205
+2026-06-01,Kisumu,In-store,Laptops,453000,398640,4,4,54360
+2026-06-01,Kisumu,In-store,Phones,320520,264960,10,10,55560
+2026-06-01,Kisumu,In-store,Smart Home,313020,221620,33,30,91400
+2026-06-01,Kisumu,In-store,Tablets,295220,246010,8,8,49210
+2026-06-01,Kisumu,Online,Accessories,52580,24230,31,21,28350
+2026-06-01,Kisumu,Online,Audio,108375,71780,16,14,36595
+2026-06-01,Kisumu,Online,Laptops,303000,266640,3,3,36360
+2026-06-01,Kisumu,Online,Phones,376080,311040,10,8,65040
+2026-06-01,Kisumu,Online,Smart Home,127830,92120,11,9,35710
+2026-06-01,Kisumu,Online,Tablets,163140,135790,4,4,27350
+2026-06-01,Kisumu,Phone order,Accessories,3325,1700,2,2,1625
+2026-06-01,Kisumu,Phone order,Audio,35235,23400,6,6,11835
+2026-06-01,Kisumu,Phone order,Laptops,78300,76560,1,1,1740
+2026-06-01,Kisumu,Phone order,Phones,157080,130560,4,3,26520
+2026-06-01,Kisumu,Phone order,Smart Home,85400,60480,5,4,24920
+2026-06-01,Kisumu,Phone order,Tablets,106340,89210,2,2,17130
+2026-06-01,Mombasa,In-store,Accessories,74095,33830,43,28,40265
+2026-06-01,Mombasa,In-store,Audio,217020,147460,27,22,69560
+2026-06-01,Mombasa,In-store,Laptops,598200,533280,6,6,64920
+2026-06-01,Mombasa,In-store,Phones,365760,299520,16,13,66240
+2026-06-01,Mombasa,In-store,Smart Home,146000,104440,18,16,41560
+2026-06-01,Mombasa,In-store,Tablets,103020,86920,3,3,16100
+2026-06-01,Mombasa,Online,Accessories,60330,27470,40,27,32860
+2026-06-01,Mombasa,Online,Audio,109650,72950,19,16,36700
+2026-06-01,Mombasa,Online,Laptops,843750,744480,9,9,99270
+2026-06-01,Mombasa,Online,Phones,415440,343680,15,14,71760
+2026-06-01,Mombasa,Online,Smart Home,169000,124460,23,20,44540
+2026-06-01,Mombasa,Online,Tablets,178320,154500,7,7,23820
+2026-06-01,Mombasa,Phone order,Accessories,20855,9720,14,9,11135
+2026-06-01,Mombasa,Phone order,Audio,40230,26900,6,5,13330
+2026-06-01,Mombasa,Phone order,Laptops,66000,58080,1,1,7920
+2026-06-01,Mombasa,Phone order,Phones,38760,32640,1,1,6120
+2026-06-01,Mombasa,Phone order,Smart Home,87800,61460,10,7,26340
+2026-06-01,Nairobi,In-store,Accessories,160795,72870,101,71,87925
+2026-06-01,Nairobi,In-store,Audio,310785,208520,50,43,102265
+2026-06-01,Nairobi,In-store,Laptops,386250,348480,6,6,37770
+2026-06-01,Nairobi,In-store,Phones,1655520,1370880,50,45,284640
+2026-06-01,Nairobi,In-store,Smart Home,573160,413140,63,53,160020
+2026-06-01,Nairobi,In-store,Tablets,448860,373270,12,12,75590
+2026-06-01,Nairobi,Online,Accessories,134135,61890,70,49,72245
+2026-06-01,Nairobi,Online,Audio,176160,117010,30,26,59150
+2026-06-01,Nairobi,Online,Laptops,810000,712800,11,11,97200
+2026-06-01,Nairobi,Online,Phones,933360,766080,31,27,167280
+2026-06-01,Nairobi,Online,Smart Home,377260,268380,36,31,108880
+2026-06-01,Nairobi,Online,Tablets,392400,328340,13,13,64060
+2026-06-01,Nairobi,Phone order,Accessories,17460,8130,11,9,9330
+2026-06-01,Nairobi,Phone order,Audio,106095,71020,17,13,35075
+2026-06-01,Nairobi,Phone order,Laptops,709950,649440,8,8,60510
+2026-06-01,Nairobi,Phone order,Phones,111480,92160,4,4,19320
+2026-06-01,Nairobi,Phone order,Smart Home,176430,130060,20,15,46370
+2026-06-01,Nairobi,Phone order,Tablets,102120,86930,3,3,15190
+2026-06-01,Nakuru,In-store,Accessories,48650,22360,24,17,26290
+2026-06-01,Nakuru,In-store,Audio,140220,91460,20,17,48760
+2026-06-01,Nakuru,In-store,Laptops,388500,345840,5,5,42660
+2026-06-01,Nakuru,In-store,Phones,200760,163200,9,8,37560
+2026-06-01,Nakuru,In-store,Smart Home,114130,82040,13,11,32090
+2026-06-01,Nakuru,In-store,Tablets,60480,55110,2,2,5370
+2026-06-01,Nakuru,Online,Accessories,31285,14330,22,14,16955
+2026-06-01,Nakuru,Online,Audio,66060,45430,7,5,20630
+2026-06-01,Nakuru,Online,Laptops,452550,403920,6,6,48630
+2026-06-01,Nakuru,Online,Phones,328800,270720,9,8,58080
+2026-06-01,Nakuru,Online,Smart Home,70400,50680,6,5,19720
+2026-06-01,Nakuru,Online,Tablets,34200,29520,2,2,4680
+2026-06-01,Nakuru,Phone order,Accessories,28815,13330,16,11,15485
+2026-06-01,Nakuru,Phone order,Audio,27555,18130,6,5,9425
+2026-06-01,Nakuru,Phone order,Laptops,207300,190080,2,2,17220
+2026-06-01,Nakuru,Phone order,Phones,148680,120960,3,3,27720
+2026-06-01,Nakuru,Phone order,Smart Home,20000,14000,1,1,6000
+2026-06-01,Nakuru,Phone order,Tablets,53960,46580,2,2,7380
